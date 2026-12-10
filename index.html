@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NK Studio — Simple, useful apps for iPhone and iPad</title>
-  <meta name="description" content="NK Studio is an independent app studio building simple, private, native apps for the App Store: AnyFile, AnyCompressor, AnyPDF, Daily Quotes, Âm Lịch, GPLX 2026 and Mô Phỏng.">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#F4F5F9" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#05060B" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="NK Studio is an independent app studio building simple, private, native apps for the App Store: Zeis Cam, Zeis Vintage Cam, Zeis Photobooth, AnyFile, AnyCompressor, AnyPDF, Daily Quotes, Âm Lịch, GPLX 2026 and Mô Phỏng.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#05070E">
+  <script>try{if(localStorage.getItem('nk-theme')==='light'){document.documentElement.dataset.theme='light';document.querySelector('meta[name=theme-color]').content='#F3F6FC';}}catch(e){}</script>
   <link rel="canonical" href="https://nkstudio.space/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NK Studio">
@@ -19,13 +19,14 @@
   <link rel="apple-touch-icon" href="assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","name":"NK Studio","url":"https://nkstudio.space/","logo":"https://nkstudio.space/assets/favicon.png","email":"huyduc.dev@gmail.com"}
   </script>
 </head>
 <body>
+  <div class="progress" aria-hidden="true"></div>
   <header class="site-header">
     <div class="wrap nav">
       <a class="logo" href="index.html" aria-label="NK Studio home">
@@ -33,12 +34,19 @@
         <img class="logo-light" src="assets/logo-light-text.png" alt="NK Studio">
       </a>
       <nav class="nav-links" aria-label="Main">
+        <a class="nav-zeis" href="#zeis">Zeis</a>
         <a href="#apps">Apps</a>
-        <a href="#privacy">Privacy</a>
+        <a class="hide-sm" href="#privacy">Privacy</a>
         <a class="hide-sm" href="#principles">Studio</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="btn btn-primary nav-cta" href="mailto:huyduc.dev@gmail.com">Get in touch</a>
+      <div class="nav-right">
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme" data-theme-toggle>
+          <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="btn btn-primary nav-cta" href="mailto:huyduc.dev@gmail.com">Get in touch</a>
+      </div>
     </div>
   </header>
 
@@ -48,7 +56,7 @@
       <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
       <div class="wrap hero-grid">
         <div class="hero-text">
-          <span class="chip reveal"><span class="dot"></span>Independent app studio</span>
+          <span class="chip reveal"><span class="dot"></span>New · Zeis Optical Series</span>
           <h1 class="reveal" style="--d:.08s">Simple apps<br>that <span class="grad-text">just work.</span></h1>
           <p class="hero-lead reveal" style="--d:.16s">NK Studio designs and builds native apps for iPhone and iPad — focused tools that are fast, private and a pleasure to use every day.</p>
           <div class="actions reveal" style="--d:.24s">
@@ -58,7 +66,7 @@
             <a class="btn btn-secondary" href="#contact">Contact us</a>
           </div>
           <ul class="trust reveal" style="--d:.32s">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>7 apps on the App Store</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>10 apps on the App Store</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>No account needed</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Built with SwiftUI</li>
           </ul>
@@ -70,16 +78,23 @@
             <span><strong>On-device</strong><small>Your files stay with you</small></span>
           </div>
           <div class="board">
-            <div class="board-status"><span>9:41</span><i><b></b></i></div>
+            <div class="board-status"><span>9:41</span><span class="board-island"></span><i><b></b></i></div>
             <div class="board-grid">
+              <figure class="is-new"><img src="assets/icon-zeiscam.png" alt=""><figcaption>Zeis Cam</figcaption></figure>
+              <figure class="is-new"><img src="assets/icon-zeisvintagecam.png" alt=""><figcaption>Zeis Vintage</figcaption></figure>
+              <figure class="is-new"><img src="assets/icon-zeisphotobooth.png" alt=""><figcaption>Photobooth</figcaption></figure>
+              <figure><img src="assets/icon-anypdf.png" alt=""><figcaption>AnyPDF</figcaption></figure>
+              <div class="board-widget">
+                <div class="bw-top"><span><i></i>On-device</span><span>Zeis</span></div>
+                <div class="bw-main">Optical engine ready</div>
+                <div class="bw-bars"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+              </div>
               <figure><img src="assets/icon-anyfile.png" alt=""><figcaption>AnyFile</figcaption></figure>
               <figure><img src="assets/icon-anycompressor.png" alt=""><figcaption>AnyCompressor</figcaption></figure>
-              <figure><img src="assets/icon-anypdf.png" alt=""><figcaption>AnyPDF</figcaption></figure>
               <figure><img src="assets/icon-dailyquotes.png" alt=""><figcaption>Daily Quotes</figcaption></figure>
               <figure><img src="assets/icon-licham.png" alt=""><figcaption>Âm Lịch</figcaption></figure>
               <figure><img src="assets/icon-gplx.png" alt=""><figcaption>GPLX 2026</figcaption></figure>
               <figure><img src="assets/icon-mophong.png" alt=""><figcaption>Mô Phỏng</figcaption></figure>
-              <figure class="more"><span>+</span><figcaption>Coming soon</figcaption></figure>
             </div>
             <div class="board-dots"><span></span><span></span></div>
           </div>
@@ -89,11 +104,22 @@
           </div>
         </div>
       </div>
+      <div class="wrap">
+        <div class="telemetry reveal" style="--d:.3s">
+          <div class="telemetry-item"><div class="telemetry-val">10<em>apps</em></div><div class="telemetry-lbl">On the App Store</div></div>
+          <div class="telemetry-item"><div class="telemetry-val">0<em>accounts</em></div><div class="telemetry-lbl">Sign-up required</div></div>
+          <div class="telemetry-item"><div class="telemetry-val">100<em>%</em></div><div class="telemetry-lbl">Processed on device</div></div>
+          <div class="telemetry-item"><div class="telemetry-val">iOS<em>native</em></div><div class="telemetry-lbl">Built with SwiftUI</div></div>
+        </div>
+      </div>
     </section>
 
     <!-- Marquee -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee-track">
+        <span class="marquee-item"><img src="assets/icon-zeiscam.png" alt="">Zeis Cam<span class="m-new">NEW</span></span>
+        <span class="marquee-item"><img src="assets/icon-zeisvintagecam.png" alt="">Zeis VintageCam<span class="m-new">NEW</span></span>
+        <span class="marquee-item"><img src="assets/icon-zeisphotobooth.png" alt="">Zeis Photobooth<span class="m-new">NEW</span></span>
         <span class="marquee-item"><img src="assets/icon-anyfile.png" alt="">AnyFile</span>
         <span class="marquee-item"><img src="assets/icon-anycompressor.png" alt="">AnyCompressor</span>
         <span class="marquee-item"><img src="assets/icon-anypdf.png" alt="">AnyPDF</span>
@@ -101,6 +127,9 @@
         <span class="marquee-item"><img src="assets/icon-licham.png" alt="">Âm Lịch Việt Nam</span>
         <span class="marquee-item"><img src="assets/icon-gplx.png" alt="">GPLX 2026</span>
         <span class="marquee-item"><img src="assets/icon-mophong.png" alt="">Mô Phỏng GPLX</span>
+        <span class="marquee-item"><img src="assets/icon-zeiscam.png" alt="">Zeis Cam<span class="m-new">NEW</span></span>
+        <span class="marquee-item"><img src="assets/icon-zeisvintagecam.png" alt="">Zeis VintageCam<span class="m-new">NEW</span></span>
+        <span class="marquee-item"><img src="assets/icon-zeisphotobooth.png" alt="">Zeis Photobooth<span class="m-new">NEW</span></span>
         <span class="marquee-item"><img src="assets/icon-anyfile.png" alt="">AnyFile</span>
         <span class="marquee-item"><img src="assets/icon-anycompressor.png" alt="">AnyCompressor</span>
         <span class="marquee-item"><img src="assets/icon-anypdf.png" alt="">AnyPDF</span>
@@ -111,82 +140,184 @@
       </div>
     </div>
 
+    <!-- Zeis Optical Series -->
+    <section id="zeis" class="section">
+      <div class="wrap">
+        <div class="zeis-shell reveal">
+          <div class="zeis-aperture" aria-hidden="true"></div>
+          <div class="zeis-head">
+            <div>
+              <span class="zeis-kicker"><i></i>Zeis Optical Series</span>
+              <h2>Three new cameras.<br><span>One optical soul.</span></h2>
+              <p>A family of camera apps for iPhone and iPad — from a precise everyday camera to analog film looks and a pocket photobooth.</p>
+            </div>
+            <div class="zeis-meta-pill"><strong>3 new apps</strong>iPhone &amp; iPad</div>
+          </div>
+          <div class="zeis-grid">
+          <article class="zeis-card reveal" style="--accent:#D94848; --d:0s">
+            <span class="reticle" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <div class="zeis-top">
+              <img class="zeis-icon" src="assets/icon-zeiscam.png" alt="Zeis Cam app icon" width="82" height="82">
+              <div class="zeis-badges"><span class="badge-new">New</span><span class="zeis-code">ZS-01</span></div>
+            </div>
+            <h3>Zeis Cam</h3>
+            <span class="zeis-sub">AI Optical Engine</span>
+            <p>A precision camera with an AI-tuned optical engine for crisp, natural photos straight from your iPhone.</p>
+            <ul class="zeis-specs"><li>AI optics</li><li>Pro controls</li><li>On-device</li></ul>
+          </article>
+          <article class="zeis-card reveal" style="--accent:#D8C7A8; --d:0.06s">
+            <span class="reticle" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <div class="zeis-top">
+              <img class="zeis-icon" src="assets/icon-zeisvintagecam.png" alt="Zeis VintageCam app icon" width="82" height="82">
+              <div class="zeis-badges"><span class="badge-new">New</span><span class="zeis-code">ZS-02</span></div>
+            </div>
+            <h3>Zeis VintageCam</h3>
+            <span class="zeis-sub">20 cameras · 300+ film colors</span>
+            <p>Real vintage cameras, real film looks — live in the viewfinder. Classic film, point &amp; shoot, digicam, instant, Y2K flip phone and video, across 5 eras.</p>
+            <ul class="zeis-specs"><li>20 cameras</li><li>300+ film colors</li><li>TLR &amp; instant</li><li>90s date stamp</li></ul>
+          </article>
+          <article class="zeis-card reveal" style="--accent:#E86A6A; --d:0.12s">
+            <span class="reticle" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <div class="zeis-top">
+              <img class="zeis-icon" src="assets/icon-zeisphotobooth.png" alt="Zeis Photobooth app icon" width="82" height="82">
+              <div class="zeis-badges"><span class="badge-new">New</span><span class="zeis-code">ZS-03</span></div>
+            </div>
+            <h3>Zeis Photobooth</h3>
+            <span class="zeis-sub">4-Cut Film Studio</span>
+            <p>4-cut film studio with live beauty and cutout stickers — print-ready strips straight from your iPhone.</p>
+            <ul class="zeis-specs"><li>4-cut</li><li>23 film looks</li><li>Metal GPU beauty</li><li>300 DPI</li></ul>
+          </article>
+          </div>
+          <div class="zeis-showcase">
+            <figure class="shot reveal"><button type="button" data-zoom="assets/shots/zeisphotobooth-header.webp" aria-label="Enlarge Zeis Photobooth banner"><img src="assets/shots/zeisphotobooth-header.webp" alt="Zeis Photobooth — 4-Cut Film Studio, Live Beauty and Cutout Stickers" width="1600" height="686" loading="lazy"></button></figure>
+            <figure class="shot reveal" style="--d:.06s"><button type="button" data-zoom="assets/shots/zeisvintagecam-header.webp" aria-label="Enlarge Zeis VintageCam banner"><img src="assets/shots/zeisvintagecam-header.webp" alt="Zeis VintageCam — 20 cameras, 300+ film colors" width="1600" height="686" loading="lazy"></button></figure>
+            <figure class="shot wide reveal"><button type="button" data-zoom="assets/shots/zeisvintagecam-screens.webp" aria-label="Enlarge Zeis VintageCam screenshots"><img src="assets/shots/zeisvintagecam-screens.webp" alt="Zeis VintageCam screenshots: viewfinder, camera picker, TLR, film looks, instant, flip phone and 90s date stamp" width="2400" height="725" loading="lazy"></button><figcaption>Zeis VintageCam · TLR, instant film, Y2K flip phone &amp; 90s date stamp</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Apps -->
     <section id="apps" class="section">
       <div class="wrap">
-        <div class="section-head reveal">
-          <span class="eyebrow">Our apps</span>
-          <h2>Seven focused tools.<br>One simple idea.</h2>
-          <p>Each app does one job really well — available on the App Store for iPhone and iPad.</p>
+        <div class="apps-bar">
+          <div class="section-head reveal">
+            <span class="eyebrow">Our apps</span>
+            <h2>Ten focused tools.<br>One simple idea.</h2>
+            <p>Each app does one job really well — available on the App Store for iPhone and iPad.</p>
+          </div>
+          <div class="filter-tabs reveal" role="tablist" aria-label="Filter apps">
+            <button class="filter-tab active" type="button" role="tab" aria-selected="true" data-filter="all">All <span>10</span></button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="camera">Camera <span>3</span></button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="files">Files &amp; PDF <span>3</span></button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="life">Lifestyle <span>2</span></button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="edu">Education <span>2</span></button>
+          </div>
         </div>
 
         <div class="bento">
-          <article class="card app span-4 feature reveal" style="--accent:#2F6BFF">
+          <article class="card app span-4 feature reveal" data-cat="files" style="--accent:#2F6BFF">
             <div class="feature-art" aria-hidden="true"></div>
             <div class="app-top">
               <img class="app-icon" src="assets/icon-anypdf.png" alt="AnyPDF app icon" width="96" height="96">
-              <span class="cat">Business</span>
+              <div class="app-pills"><span class="cat">Business</span></div>
             </div>
             <h3>AnyPDF</h3>
-            <p>Scan, edit, sign, merge, compress and convert PDFs — more than 15 PDF tools in one simple app.</p>
-            <ul class="tags"><li>Scan</li><li>Edit</li><li>Sign</li><li>Merge</li><li>Compress</li><li>Convert</li></ul>
+            <p>Your PDF studio: scan, create &amp; convert — 15 PDF tools in one simple app, plus translate, sign and annotate.</p>
+            <ul class="tags"><li>Scan</li><li>Edit</li><li>Sign</li><li>Annotate</li><li>Translate</li><li>Compress</li></ul>
+            <div class="app-foot"><span>15+ PDF tools</span><span>On-device</span></div>
           </article>
-
-          <article class="card app reveal" style="--accent:#0A84FF; --d:.06s">
+          <article class="card app reveal" data-cat="files" style="--accent:#0A84FF; --d:0.06s">
             <div class="app-top">
               <img class="app-icon" src="assets/icon-anyfile.png" alt="AnyFile app icon" width="76" height="76">
-              <span class="cat">Productivity</span>
+              <div class="app-pills"><span class="cat">Productivity</span></div>
             </div>
             <h3>AnyFile</h3>
-            <p>An all-in-one file manager: organize, preview, unzip and convert files in one place.</p>
+            <p>All your files. One beautiful place — organize, preview, unzip and convert.</p>
           </article>
-
-          <article class="card app reveal" style="--accent:#12A8F5">
+          <article class="card app reveal" data-cat="camera" style="--accent:#D94848">
+            <div class="app-top">
+              <img class="app-icon" src="assets/icon-zeiscam.png" alt="Zeis Cam app icon" width="76" height="76">
+              <div class="app-pills"><span class="new-pill">New</span><span class="cat">Photo</span></div>
+            </div>
+            <h3>Zeis Cam</h3>
+            <p>Precision camera with an AI-tuned optical engine for crisp, natural photos.</p>
+          </article>
+          <article class="card app reveal" data-cat="camera" style="--accent:#C9A66B; --d:0.06s">
+            <div class="app-top">
+              <img class="app-icon" src="assets/icon-zeisvintagecam.png" alt="Zeis VintageCam app icon" width="76" height="76">
+              <div class="app-pills"><span class="new-pill">New</span><span class="cat">Photo</span></div>
+            </div>
+            <h3>Zeis VintageCam</h3>
+            <p>Real vintage cameras, real film looks — 20 cameras and 300+ film colors.</p>
+          </article>
+          <article class="card app reveal" data-cat="camera" style="--accent:#E86A6A; --d:0.12s">
+            <div class="app-top">
+              <img class="app-icon" src="assets/icon-zeisphotobooth.png" alt="Zeis Photobooth app icon" width="76" height="76">
+              <div class="app-pills"><span class="new-pill">New</span><span class="cat">Photo</span></div>
+            </div>
+            <h3>Zeis Photobooth</h3>
+            <p>4-cut film studio with live beauty, cutout stickers and 23 film looks.</p>
+          </article>
+          <article class="card app reveal" data-cat="files" style="--accent:#12A8F5">
             <div class="app-top">
               <img class="app-icon" src="assets/icon-anycompressor.png" alt="AnyCompressor app icon" width="76" height="76">
-              <span class="cat">Utilities</span>
+              <div class="app-pills"><span class="cat">Utilities</span></div>
             </div>
             <h3>AnyCompressor</h3>
-            <p>Shrink photos, videos and audio, and pack files into ZIP archives to free up space.</p>
+            <p>Zip, unzip &amp; shrink any file — photos, videos and audio included.</p>
           </article>
-
-          <article class="card app reveal" style="--accent:#C35CF0; --d:.06s">
+          <article class="card app reveal" data-cat="life" style="--accent:#C35CF0; --d:0.06s">
             <div class="app-top">
               <img class="app-icon" src="assets/icon-dailyquotes.png" alt="Daily Quotes app icon" width="76" height="76">
-              <span class="cat">Lifestyle</span>
+              <div class="app-pills"><span class="cat">Lifestyle</span></div>
             </div>
             <h3>Daily Quotes</h3>
             <p>A fresh quote every day on your home screen, with beautiful widgets and themes.</p>
           </article>
-
-          <article class="card app reveal" style="--accent:#D9362B; --d:.12s">
+          <article class="card app reveal" data-cat="life" style="--accent:#D9362B; --d:0.12s">
             <div class="app-top">
               <img class="app-icon" src="assets/icon-licham.png" alt="Âm Lịch app icon" width="76" height="76">
-              <span class="cat">Reference</span>
+              <div class="app-pills"><span class="cat">Reference</span></div>
             </div>
             <h3>Âm Lịch Việt Nam</h3>
             <p>Vietnamese lunar calendar with holidays, good days, events, to-dos and widgets.</p>
           </article>
-
-          <article class="card app span-3 reveal" style="--accent:#C9930F">
+          <article class="card app span-3 reveal" data-cat="edu" style="--accent:#C9930F">
             <div class="app-top">
               <img class="app-icon" src="assets/icon-gplx.png" alt="GPLX 2026 app icon" width="76" height="76">
-              <span class="cat">Education</span>
+              <div class="app-pills"><span class="cat">Education</span></div>
             </div>
             <h3>GPLX 2026</h3>
             <p>Prepare for the Vietnamese driving license theory test with the full question bank and mock exams.</p>
             <ul class="tags"><li>Full question bank</li><li>Mock exams</li></ul>
           </article>
-
-          <article class="card app span-3 reveal" style="--accent:#F08A00; --d:.06s">
+          <article class="card app span-3 reveal" data-cat="edu" style="--accent:#F08A00; --d:0.06s">
             <div class="app-top">
               <img class="app-icon" src="assets/icon-mophong.png" alt="Mô Phỏng app icon" width="76" height="76">
-              <span class="cat">Education</span>
+              <div class="app-pills"><span class="cat">Education</span></div>
             </div>
             <h3>Mô Phỏng GPLX</h3>
             <p>Practice all 120 hazard-perception simulation situations of the Vietnamese driving test.</p>
             <ul class="tags"><li>120 situations</li><li>Hazard perception</li></ul>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showcase -->
+    <section id="showcase" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Inside the apps</span>
+          <h2>See them in action.</h2>
+          <p>A closer look at AnyPDF, AnyFile and AnyCompressor on iPhone and iPad.</p>
+        </div>
+        <div class="showcase-grid">
+          <figure class="shot reveal"><button type="button" data-zoom="assets/shots/anypdf-header.webp" aria-label="Enlarge AnyPDF banner"><img src="assets/shots/anypdf-header.webp" alt="AnyPDF — Your PDF studio. Scan, create and convert in one app" width="1600" height="686" loading="lazy"></button><figcaption>AnyPDF · Your PDF studio on iPad &amp; iPhone</figcaption></figure>
+          <figure class="shot reveal" style="--d:.06s"><button type="button" data-zoom="assets/shots/anypdf-screens.webp" aria-label="Enlarge AnyPDF screenshots"><img src="assets/shots/anypdf-screens.webp" alt="AnyPDF screenshots: 15 PDF tools, translate, read, sign and annotate" width="2226" height="946" loading="lazy"></button><figcaption>AnyPDF · Tools, translate, read, sign &amp; annotate</figcaption></figure>
+          <figure class="shot reveal"><button type="button" data-zoom="assets/shots/anyfile-header.webp" aria-label="Enlarge AnyFile banner"><img src="assets/shots/anyfile-header.webp" alt="AnyFile — All your files. One beautiful place" width="1600" height="686" loading="lazy"></button><figcaption>AnyFile · All your files, one beautiful place</figcaption></figure>
+          <figure class="shot reveal" style="--d:.06s"><button type="button" data-zoom="assets/shots/anycompressor-header.webp" aria-label="Enlarge AnyCompressor banner"><img src="assets/shots/anycompressor-header.webp" alt="AnyCompressor — Zip, unzip and shrink any file" width="1600" height="686" loading="lazy"></button><figcaption>AnyCompressor · Zip, unzip &amp; shrink any file</figcaption></figure>
         </div>
       </div>
     </section>
@@ -199,6 +330,7 @@
             <span class="eyebrow">Privacy first</span>
             <h2>Your files never<br>leave your device.</h2>
             <p>Documents, photos and scans are processed right on your iPhone or iPad. We never upload your content to our servers — so we simply can't see it.</p>
+            <div class="pipeline" aria-label="Processing pipeline"><span>Your file</span><i>→</i><span>On-device engine</span><i>→</i><span>Result</span><i>✕</i><span>No cloud</span></div>
             <ul class="checks">
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>No account or sign-up</li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Processed on device</li>
@@ -211,6 +343,7 @@
           </div>
           <div class="vault" aria-hidden="true">
             <div class="ring"></div><div class="ring"></div><div class="ring"></div>
+            <div class="radar"></div>
             <div class="orbit"><span>PDF</span><span>ZIP</span><span>JPG</span><span>MP4</span></div>
             <div class="orbit o2"><span>DOCX</span><span>HEIC</span><span>M4A</span><span>PNG</span></div>
             <div class="core"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3z"/><path d="m9 12 2 2 4-4"/></svg></div>
@@ -233,24 +366,28 @@
             <div class="glyph glyph-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div>
             <h3>Simple by design</h3>
             <p>One clear job per app and a clean native interface — nothing between you and the task.</p>
+            <span class="value-spec">// one job · zero clutter</span>
           </div>
           <div class="card value reveal" style="--d:.06s">
             <span class="num">02</span>
             <div class="glyph glyph-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2"/></svg></div>
             <h3>Private on device</h3>
             <p>Files and documents are processed on your iPhone or iPad. No account, no uploads.</p>
+            <span class="value-spec">// local-first · no cloud</span>
           </div>
           <div class="card value reveal" style="--d:.12s">
             <span class="num">03</span>
             <div class="glyph glyph-indigo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div>
             <h3>Native for iOS</h3>
             <p>Built with SwiftUI for iPhone and iPad, with light and dark mode, widgets and extensions.</p>
+            <span class="value-spec">// SwiftUI · iPhone + iPad</span>
           </div>
           <div class="card value reveal" style="--d:.18s">
             <span class="num">04</span>
             <div class="glyph glyph-orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg></div>
             <h3>Speaks your language</h3>
             <p>Localized into many languages, so every app feels at home wherever you are.</p>
+            <span class="value-spec">// multi-language</span>
           </div>
         </div>
       </div>
@@ -286,6 +423,14 @@
           <p>Simple, private, native apps for iPhone and iPad.</p>
         </div>
         <div class="footer-col">
+          <h4>Zeis Series</h4>
+          <ul>
+            <li><a href="#zeis">Zeis Cam</a></li>
+            <li><a href="#zeis">Zeis VintageCam</a></li>
+            <li><a href="#zeis">Zeis Photobooth</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
           <h4>Apps</h4>
           <ul>
             <li><a href="#apps">AnyPDF</a></li>
@@ -317,6 +462,12 @@
       </div>
     </div>
   </footer>
+  <dialog class="lightbox" aria-label="Image preview">
+    <button class="lightbox-close" type="button" aria-label="Close preview">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <img alt="">
+  </dialog>
   <script src="main.js" defer></script>
 </body>
 </html>

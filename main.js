@@ -33,7 +33,7 @@
   const stage = document.querySelector('.stage');
   const board = document.querySelector('.board');
   if (stage && board && !reduce && matchMedia('(hover: hover) and (min-width: 901px)').matches) {
-    const base = { x: 8, y: -14 };
+    const base = { x: 7, y: -12 }; // matches .board rotateX(7deg) rotateY(-12deg) in CSS
     stage.addEventListener('pointermove', (e) => {
       const r = stage.getBoundingClientRect();
       const px = (e.clientX - r.left) / r.width - .5;
@@ -43,14 +43,70 @@
     stage.addEventListener('pointerleave', () => { board.style.transform = ''; });
   }
 
-  // App cards: cursor spotlight
-  document.querySelectorAll('.app').forEach((card) => {
+  // App + Zeis cards: cursor spotlight
+  document.querySelectorAll('.app, .zeis-card').forEach((card) => {
     card.addEventListener('pointermove', (e) => {
       const r = card.getBoundingClientRect();
       card.style.setProperty('--mx', `${e.clientX - r.left}px`);
       card.style.setProperty('--my', `${e.clientY - r.top}px`);
     });
   });
+
+  // Theme toggle (dark is default; choice persisted, applied early by the <head> script)
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  const syncThemeUI = () => {
+    const light = doc.dataset.theme === 'light';
+    if (themeMeta) themeMeta.content = light ? '#F3F6FC' : '#05070E';
+    document.querySelectorAll('[data-theme-toggle]').forEach((b) => {
+      b.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
+    });
+  };
+  document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const light = doc.dataset.theme !== 'light';
+      if (light) doc.dataset.theme = 'light'; else delete doc.dataset.theme;
+      try { localStorage.setItem('nk-theme', light ? 'light' : 'dark'); } catch {}
+      syncThemeUI();
+    });
+  });
+  syncThemeUI();
+
+  // Apps: category filter tabs
+  const tabs = document.querySelectorAll('.filter-tab[data-filter]');
+  const appCards = document.querySelectorAll('.bento .app[data-cat]');
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const f = tab.dataset.filter;
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.classList.toggle('active', on);
+        t.setAttribute('aria-selected', String(on));
+      });
+      appCards.forEach((card) => {
+        const show = f === 'all' || card.dataset.cat === f;
+        card.classList.toggle('is-hidden', !show);
+        if (show) card.classList.add('in'); // keep reveal-animated cards visible after filtering
+      });
+    });
+  });
+
+  // Screenshot lightbox
+  const lb = document.querySelector('.lightbox');
+  if (lb && typeof lb.showModal === 'function') {
+    const lbImg = lb.querySelector('img');
+    document.querySelectorAll('[data-zoom]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        lbImg.src = btn.dataset.zoom;
+        lbImg.alt = btn.querySelector('img')?.alt || '';
+        lb.showModal();
+      });
+    });
+    lb.querySelector('.lightbox-close').addEventListener('click', () => lb.close());
+    lb.addEventListener('click', (e) => { if (e.target === lb) lb.close(); }); // click backdrop
+  } else {
+    // No <dialog> support: open the image directly
+    document.querySelectorAll('[data-zoom]').forEach((btn) => btn.addEventListener('click', () => { location.href = btn.dataset.zoom; }));
+  }
 
   // Copy email
   document.querySelectorAll('[data-copy]').forEach((btn) => {
