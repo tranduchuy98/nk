@@ -56,9 +56,9 @@
           <a href="privacy.html" aria-current="page">Privacy Policy</a>
         </div>
         <dl class="card meta">
-          <div><dt>Effective date</dt><dd>December 3, 2026</dd></div>
-          <div><dt>Last updated</dt><dd>December 3, 2026</dd></div>
-          <div><dt>Version</dt><dd>2.0</dd></div>
+          <div><dt>Effective date</dt><dd>December 15, 2026</dd></div>
+          <div><dt>Last updated</dt><dd>December 15, 2026</dd></div>
+          <div><dt>Version</dt><dd>2.1</dd></div>
           <div><dt>Applies to</dt><dd>All NK Studio apps</dd></div>
         </dl>
       </div>
@@ -71,6 +71,7 @@
           <li><a href="#who-we-are">Who we are</a></li>
           <li><a href="#at-a-glance">Data at a glance</a></li>
           <li><a href="#your-content">Your files stay on device</a></li>
+          <li><a href="#zeis-cam">Zeis Cam</a></li>
           <li><a href="#no-account">No account required</a></li>
           <li><a href="#permissions">Device permissions</a></li>
           <li><a href="#analytics">Analytics &amp; diagnostics</a></li>
@@ -109,7 +110,7 @@
         <article class="card doc">
           <section id="who-we-are">
             <h2>Who we are <a class="anchor" href="#who-we-are" aria-label="Link to this section">#</a></h2>
-            <p>NK Studio (<strong>"we"</strong>, <strong>"us"</strong>, <strong>"our"</strong>) develops mobile applications for iPhone and iPad, including AnyFile, AnyCompressor, AnyPDF, Daily Quotes, Âm Lịch Việt Nam, GPLX 2026 and Mô Phỏng GPLX (together, the <strong>"Apps"</strong>). NK Studio is responsible for the processing of personal data described in this policy.</p>
+            <p>NK Studio (<strong>"we"</strong>, <strong>"us"</strong>, <strong>"our"</strong>) develops mobile applications for iPhone and iPad, including Zeis Cam, AnyFile, AnyCompressor, AnyPDF, Daily Quotes, Âm Lịch Việt Nam, GPLX 2026 and Mô Phỏng GPLX (together, the <strong>"Apps"</strong>). NK Studio is responsible for the processing of personal data described in this policy.</p>
             <p>This policy applies to the Apps and to this website. It should be read together with our <a href="terms.html">Terms of Use</a>.</p>
           </section>
 
@@ -121,6 +122,8 @@
                 <thead><tr><th>Category</th><th>Examples</th><th>Purpose</th><th>Who processes it</th></tr></thead>
                 <tbody>
                   <tr><td>Your content</td><td>Files, documents, photos, scans, signatures, audio and video</td><td>Providing the App's features</td><td>Your device only (and iCloud or a cloud service you connect, if you choose)</td></tr>
+                  <tr><td>Photos for online AI</td><td>A photo you choose to restore in Zeis Cam, after you agree</td><td>Photo restoration</td><td>Google (Gemini API)</td></tr>
+                  <tr><td>Location</td><td>Coordinates, only while the Zeis Cam Timemark stamp is on</td><td>Printing the address and a small map on your photo</td><td>Your device and Apple (maps and address lookup)</td></tr>
                   <tr><td>Usage &amp; diagnostics</td><td>Screens opened, feature events, crashes, device model, OS version, approximate region</td><td>Improving stability and features; remote app configuration</td><td>Google Firebase</td></tr>
                   <tr><td>Install attribution</td><td>Install source, device identifiers where permitted</td><td>Measuring app installs and campaigns</td><td>Adjust (in some Apps)</td></tr>
                   <tr><td>Advertising data</td><td>Advertising identifier (only with your permission), ad interactions</td><td>Showing ads in free versions</td><td>Google AdMob (in some Apps)</td></tr>
@@ -139,8 +142,20 @@
             <ul>
               <li>when you share or export a file to another app or service;</li>
               <li>when you import from or save to a cloud service you connect (such as Google Drive or Dropbox) — this happens directly between your device and that service, using the access you grant, and you can revoke it at any time;</li>
-              <li>when you use an online feature such as translation, in which case only the text you choose to translate is sent to a third-party translation service.</li>
+              <li>when you use an online feature such as translation, in which case only the text you choose to translate is sent to a third-party translation service;</li>
+              <li>when you use an online AI feature in <a href="#zeis-cam">Zeis Cam</a>, in which case the photo is sent to Google after you agree.</li>
             </ul>
+          </section>
+
+          <section id="zeis-cam">
+            <h2>Zeis Cam <a class="anchor" href="#zeis-cam" aria-label="Link to this section">#</a></h2>
+            <p>This section describes how <strong>Zeis Cam</strong> handles your information. Zeis Cam contains no ads, no third-party analytics and no tracking.</p>
+            <p><strong>On your device.</strong> Framing, subject and face detection, beauty retouching, colour, text and QR code recognition, and video editing run on your iPhone or iPad. Face detection is used only to frame the shot and apply the retouching you choose; it is not used to identify anyone. Photos and videos are kept in the App's private storage, and in your photo library when they are saved there.</p>
+            <p><strong>Photo restoration with Google Gemini.</strong> Restoring a photo online sends that photo to Google's Gemini API, which returns a restored version. Before the first photo is sent, the App tells you this and asks for your agreement; if you decline, nothing is sent. That agreement also covers later photos you choose to restore. Only the photo you restore and the restoration instructions are sent, without the photo's location data. The photo may show people's faces, so please restore only photos you have the right to use. We do not receive or keep a copy. Google handles the photo under its <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">Gemini API terms</a> and <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a>. The result is generated by AI and may differ from the original, which is always kept.</p>
+            <p><strong>Location for Timemark.</strong> If you turn on the Timemark stamp and allow location access, your coordinates are used to print the address, coordinates and a small map on your photo. Apple's map services receive the coordinates to look up the address and draw the map. We never receive your location. Anyone you share a stamped photo with can see what is printed on it.</p>
+            <p><strong>Contacts and Calendar.</strong> Zeis Cam saves a contact or event found in a photo only when you ask it to.</p>
+            <p><strong>Feedback.</strong> When you send feedback, an email is prepared with your message, any photos and contact address you add, your device model, the iOS and App versions, and a technical log. You can review it, and remove the log, in the Mail window before sending.</p>
+            <p><strong>Your choices.</strong> You can simply not use photo restoration, turn off Timemark, or remove any permission in iOS <strong>Settings</strong>. Deleting the App removes its private storage, including your agreement to photo restoration.</p>
           </section>
 
           <section id="no-account">
@@ -155,9 +170,11 @@
               <table>
                 <thead><tr><th>Permission</th><th>Used for</th></tr></thead>
                 <tbody>
-                  <tr><td>Camera</td><td>Scanning documents</td></tr>
+                  <tr><td>Camera</td><td>Scanning documents; taking photos and videos in Zeis Cam</td></tr>
                   <tr><td>Photos</td><td>Importing images and saving results to your library</td></tr>
                   <tr><td>Microphone / media</td><td>Only where an App offers recording or audio features</td></tr>
+                  <tr><td>Location</td><td>Only in Zeis Cam, for the Timemark address, coordinates and map stamp</td></tr>
+                  <tr><td>Contacts &amp; Calendar</td><td>Only in Zeis Cam, to save a contact or event found in a photo when you ask</td></tr>
                   <tr><td>Notifications</td><td>Only if you turn on reminders, such as daily quotes or study reminders</td></tr>
                   <tr><td>Tracking (ATT)</td><td>Only if you allow it, to personalize ads and measure campaigns</td></tr>
                 </tbody>
@@ -187,7 +204,7 @@
             <p>Where data protection law requires a legal basis for processing, we rely on:</p>
             <ul>
               <li><strong>Performance of a contract</strong> — to provide the Apps and Premium Features you have requested;</li>
-              <li><strong>Consent</strong> — for personalized advertising, tracking and notifications; you can withdraw consent at any time in iOS Settings;</li>
+              <li><strong>Consent</strong> — for personalized advertising, tracking, notifications, location and sending a photo to an online AI feature; you can withdraw consent at any time in iOS Settings or by no longer using the feature;</li>
               <li><strong>Legitimate interests</strong> — to keep the Apps secure and stable, fix crashes and understand which features are useful, in a way that does not override your rights;</li>
               <li><strong>Legal obligations</strong> — where we must keep or disclose information to comply with the law.</li>
             </ul>
@@ -200,8 +217,8 @@
               <table>
                 <thead><tr><th>Provider</th><th>Role</th><th>Privacy policy</th></tr></thead>
                 <tbody>
-                  <tr><td>Apple</td><td>App distribution, purchases, iCloud</td><td><a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a></td></tr>
-                  <tr><td>Google</td><td>Firebase, AdMob, Google Drive</td><td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td></tr>
+                  <tr><td>Apple</td><td>App distribution, purchases, iCloud, maps and address lookup</td><td><a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a></td></tr>
+                  <tr><td>Google</td><td>Firebase, AdMob, Google Drive, Gemini API (Zeis Cam photo restoration)</td><td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td></tr>
                   <tr><td>Dropbox</td><td>Optional cloud storage you connect</td><td><a href="https://www.dropbox.com/privacy" rel="noopener">dropbox.com/privacy</a></td></tr>
                   <tr><td>Adjust</td><td>Install attribution</td><td><a href="https://www.adjust.com/terms/privacy-policy/" rel="noopener">adjust.com/terms/privacy-policy</a></td></tr>
                 </tbody>
