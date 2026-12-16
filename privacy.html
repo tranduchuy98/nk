@@ -101,7 +101,7 @@
             <span class="note">A summary for convenience — the full policy below is what applies.</span>
           </div>
           <ul>
-            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span><span><strong>Files stay on your device</strong>They reach our servers only if you make a cloud backup, encrypted before it is sent.</span></li>
+            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span><span><strong>Files stay on your device</strong>They leave it only when you ask, such as an encrypted cloud backup or an online AI feature you agreed to.</span></li>
             <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="m3 3 18 18"/></svg></span><span><strong>No account, no profile</strong>We don't ask for your name, email or phone number.</span></li>
             <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></span><span><strong>Limited usage analytics</strong>Anonymous usage and crash data help us improve the Apps.</span></li>
             <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span><span><strong>You're in control</strong>Ads are personalized only if you allow tracking. We don't sell your data.</span></li>
@@ -124,7 +124,8 @@
                 <tbody>
                   <tr><td>Your content</td><td>Files, documents, photos, scans, signatures, audio and video</td><td>Providing the App's features</td><td>Your device only (and iCloud, a cloud service you connect or a cloud backup, if you choose)</td></tr>
                   <tr><td>Cloud backups</td><td>An encrypted copy of your files, only when you back up to AnyFile Cloud or AnyCloud; a random device ID and your subscription's transaction ID</td><td>Moving your files to another device; limiting how often and how many backups are kept</td><td>NK Studio, on Cloudflare servers</td></tr>
-                  <tr><td>Photos for online AI</td><td>A photo you choose to restore in Zeis Cam, after you agree</td><td>Photo restoration</td><td>Google (Gemini API)</td></tr>
+                  <tr><td>Photos for online AI</td><td>In Zeis Cam, after you agree: the viewfinder image when you tap AI, and a photo you choose to restore</td><td>Composition suggestions; photo restoration</td><td>Google (Gemini API), through our server on Cloudflare, which does not store them</td></tr>
+                  <tr><td>Online AI usage</td><td>In Zeis Cam: a random device ID, how many times online AI was used, and your subscription's transaction ID if you have one</td><td>Applying usage limits and preventing abuse</td><td>NK Studio, on Cloudflare and Google Firebase servers</td></tr>
                   <tr><td>Location</td><td>Coordinates, only while the Zeis Cam Timemark stamp is on</td><td>Printing the address and a small map on your photo</td><td>Your device and Apple (maps and address lookup)</td></tr>
                   <tr><td>Usage &amp; diagnostics</td><td>Screens opened, feature events, crashes, device model, OS version, approximate region</td><td>Improving stability and features; remote app configuration</td><td>Google Firebase</td></tr>
                   <tr><td>Install attribution</td><td>Install source, device identifiers where permitted</td><td>Measuring app installs and campaigns</td><td>Adjust (in some Apps)</td></tr>
@@ -139,14 +140,14 @@
 
           <section id="your-content">
             <h2>Your files stay on your device <a class="anchor" href="#your-content" aria-label="Link to this section">#</a></h2>
-            <p>Files, photos, documents, scans, signatures and other content you open or create in the Apps are processed <strong>locally on your device</strong> and stored in the App's private storage — and in iCloud if you choose to use it. We do not upload it to our servers unless you make a <a href="#cloud-backup">cloud backup</a>.</p>
+            <p>Files, photos, documents, scans, signatures and other content you open or create in the Apps are processed <strong>locally on your device</strong> and stored in the App's private storage — and in iCloud if you choose to use it. We do not upload it to our servers unless you make a <a href="#cloud-backup">cloud backup</a> or use an online AI feature in <a href="#zeis-cam">Zeis Cam</a>.</p>
             <p>Your content leaves your device only when you ask for it, for example:</p>
             <ul>
               <li>when you share or export a file to another app or service;</li>
               <li>when you import from or save to a cloud service you connect (such as Google Drive or Dropbox) — this happens directly between your device and that service, using the access you grant, and you can revoke it at any time;</li>
               <li>when you back up to AnyFile Cloud or AnyCloud, as described in <a href="#cloud-backup">Cloud backup</a>;</li>
               <li>when you use an online feature such as translation, in which case only the text you choose to translate is sent to a third-party translation service;</li>
-              <li>when you use an online AI feature in <a href="#zeis-cam">Zeis Cam</a>, in which case the photo is sent to Google after you agree.</li>
+              <li>when you use an online AI feature in <a href="#zeis-cam">Zeis Cam</a>, in which case the image is sent to Google, through our server, after you agree.</li>
             </ul>
           </section>
 
@@ -160,14 +161,17 @@
 
           <section id="zeis-cam">
             <h2>Zeis Cam <a class="anchor" href="#zeis-cam" aria-label="Link to this section">#</a></h2>
-            <p>This section describes how <strong>Zeis Cam</strong> handles your information. Zeis Cam contains no ads, no third-party analytics and no tracking.</p>
-            <p><strong>On your device.</strong> Framing, subject and face detection, beauty retouching, colour, text and QR code recognition, and video editing run on your iPhone or iPad. Face detection is used only to frame the shot and apply the retouching you choose; it is not used to identify anyone. Photos and videos are kept in the App's private storage, and in your photo library when they are saved there.</p>
-            <p><strong>Photo restoration with Google Gemini.</strong> Restoring a photo online sends that photo to Google's Gemini API, which returns a restored version. Before the first photo is sent, the App tells you this and asks for your agreement; if you decline, nothing is sent. That agreement also covers later photos you choose to restore. Only the photo you restore and the restoration instructions are sent, without the photo's location data. The photo may show people's faces, so please restore only photos you have the right to use. We do not receive or keep a copy. Google handles the photo under its <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">Gemini API terms</a> and <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a>. The result is generated by AI and may differ from the original, which is always kept.</p>
+            <p>This section describes how <strong>Zeis Cam</strong> handles your information. Zeis Cam contains no ads and does not track you across other companies' apps and websites. It uses Google Firebase for usage analytics, as described below.</p>
+            <p><strong>On your device.</strong> Subject and face detection, on-device framing, beauty retouching, colour, text and QR code recognition, and video editing run on your iPhone or iPad. Face detection is used only to frame the shot and apply the retouching you choose; it is not used to identify anyone. Photos and videos are kept in the App's private storage, and in your photo library when they are saved there.</p>
+            <p><strong>Online AI with Google Gemini.</strong> Zeis Cam has two features that can use Google's Gemini API. <em>AI framing</em>: each time you tap AI, the image in the viewfinder is sent to suggest a composition. <em>Photo restoration</em>: the photo you choose to restore is sent, and a restored version is returned. The App explains this and asks for your agreement separately for each feature before the first image is sent. If you decline, nothing is sent for that feature, and framing uses the AI on your device. Your agreement also covers later uses of the same feature.</p>
+            <p><strong>What is sent, and who handles it.</strong> The image and our instructions to the AI are sent, without the image's location data. They pass through our server, hosted by Cloudflare, which forwards them to Google and returns the result; our server does not store the images or the results. If you enter your own API key in Settings, the image goes directly to the provider of that key instead. Images may show people's faces, so please use these features only with images you have the right to use. Google handles the images under its <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">Gemini API terms</a> and <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a>. Results are generated by AI and may be inaccurate or differ from the original, which is always kept when you restore a photo.</p>
+            <p><strong>Usage limits.</strong> To limit how often AI features are used and to prevent abuse, the App creates a random device ID and keeps it in the iOS Keychain, where it can remain after the App is deleted. The ID and the number of uses are stored on our Cloudflare server and in Google Firebase. If you subscribe, our server also uses the transaction ID signed by Apple. Apple's App Attest and Google's Firebase App Check confirm that requests come from a genuine copy of the App. None of this includes your name, email address or Apple ID.</p>
+            <p><strong>Usage analytics.</strong> Zeis Cam uses Google Firebase Analytics to understand how the App is used, for example app opens, device model, iOS version and approximate region. It does not use the advertising identifier, and your photos are never part of it.</p>
             <p><strong>AnyCloud.</strong> If you back up to AnyCloud, an encrypted copy of your photos, videos, GIFs and saved looks is stored on our servers for up to 30 days. A photo's own location data, if it has any, is inside that encrypted copy. See <a href="#cloud-backup">Cloud backup</a>.</p>
             <p><strong>Location for Timemark.</strong> If you turn on the Timemark stamp and allow location access, your coordinates are used to print the address, coordinates and a small map on your photo. Apple's map services receive the coordinates to look up the address and draw the map. We do not receive your location from this feature. Anyone you share a stamped photo with can see what is printed on it.</p>
             <p><strong>Contacts and Calendar.</strong> Zeis Cam saves a contact or event found in a photo only when you ask it to.</p>
             <p><strong>Feedback.</strong> When you send feedback, an email is prepared with your message, any photos and contact address you add, your device model, the iOS and App versions, and a technical log. You can review it, and remove the log, in the Mail window before sending.</p>
-            <p><strong>Your choices.</strong> You can simply not use photo restoration or AnyCloud, turn off Timemark, or remove any permission in iOS <strong>Settings</strong>. Deleting the App removes its private storage, including your agreement to photo restoration. A backup already in AnyCloud stays there until it is restored or 30 days have passed.</p>
+            <p><strong>Your choices.</strong> You can choose on-device framing in the App's Settings, simply not use photo restoration or AnyCloud, turn off Timemark, or remove any permission in iOS <strong>Settings</strong>. Deleting the App removes its private storage, including your agreements to online AI. The random device ID and usage counts described above are kept so that limits still apply after a reinstall; you can ask us to delete the counts. A backup already in AnyCloud stays there until it is restored or 30 days have passed.</p>
           </section>
 
           <section id="no-account">
@@ -208,15 +212,15 @@
 
           <section id="purchases">
             <h2>Purchases <a class="anchor" href="#purchases" aria-label="Link to this section">#</a></h2>
-            <p>In-app purchases and subscriptions are processed by <strong>Apple</strong> through your Apple ID. We never receive your name or payment card details. We receive only the information Apple provides to confirm that a purchase or subscription is valid. When you make a <a href="#cloud-backup">cloud backup</a>, this includes a transaction ID that our server keeps to apply the backup limits.</p>
+            <p>In-app purchases and subscriptions are processed by <strong>Apple</strong> through your Apple ID. We never receive your name or payment card details. We receive only the information Apple provides to confirm that a purchase or subscription is valid. When you make a <a href="#cloud-backup">cloud backup</a>, or use online AI in <a href="#zeis-cam">Zeis Cam</a>, this includes a transaction ID that our server keeps to apply usage limits.</p>
           </section>
 
           <section id="legal-bases">
             <h2>Why we process data <a class="anchor" href="#legal-bases" aria-label="Link to this section">#</a></h2>
             <p>Where data protection law requires a legal basis for processing, we rely on:</p>
             <ul>
-              <li><strong>Performance of a contract</strong> — to provide the Apps and Premium Features you have requested, including cloud backups;</li>
-              <li><strong>Consent</strong> — for personalized advertising, tracking, notifications, location and sending a photo to an online AI feature; you can withdraw consent at any time in iOS Settings or by no longer using the feature;</li>
+              <li><strong>Performance of a contract</strong> — to provide the Apps and Premium Features you have requested, including cloud backups and their usage limits;</li>
+              <li><strong>Consent</strong> — for personalized advertising, tracking, notifications, location and sending images to an online AI feature; you can withdraw consent at any time in iOS Settings or by no longer using the feature;</li>
               <li><strong>Legitimate interests</strong> — to keep the Apps secure and stable, fix crashes and understand which features are useful, in a way that does not override your rights;</li>
               <li><strong>Legal obligations</strong> — where we must keep or disclose information to comply with the law.</li>
             </ul>
@@ -230,8 +234,8 @@
                 <thead><tr><th>Provider</th><th>Role</th><th>Privacy policy</th></tr></thead>
                 <tbody>
                   <tr><td>Apple</td><td>App distribution, purchases, iCloud, maps and address lookup</td><td><a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a></td></tr>
-                  <tr><td>Google</td><td>Firebase, AdMob, Google Drive, Gemini API (Zeis Cam photo restoration)</td><td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td></tr>
-                  <tr><td>Cloudflare</td><td>Hosting for AnyFile Cloud and AnyCloud backups</td><td><a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">cloudflare.com/privacypolicy</a></td></tr>
+                  <tr><td>Google</td><td>Firebase, AdMob, Google Drive, Gemini API (Zeis Cam AI framing and photo restoration)</td><td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td></tr>
+                  <tr><td>Cloudflare</td><td>Hosting for AnyFile Cloud and AnyCloud backups, and for the Zeis Cam online AI server</td><td><a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">cloudflare.com/privacypolicy</a></td></tr>
                   <tr><td>Dropbox</td><td>Optional cloud storage you connect</td><td><a href="https://www.dropbox.com/privacy" rel="noopener">dropbox.com/privacy</a></td></tr>
                   <tr><td>Adjust</td><td>Install attribution</td><td><a href="https://www.adjust.com/terms/privacy-policy/" rel="noopener">adjust.com/terms/privacy-policy</a></td></tr>
                 </tbody>
