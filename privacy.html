@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — NK Studio</title>
-  <meta name="description" content="How NK Studio apps handle your information: files processed on your device, no account required, and clear choices about analytics and ads.">
+  <meta name="description" content="How NK Studio apps handle your information: files processed on your device, optional encrypted backups, no account required, and clear choices about analytics and ads.">
   <meta name="color-scheme" content="dark light">
   <link rel="canonical" href="https://nkstudio.space/privacy.html">
   <link rel="icon" href="assets/favicon.png">
@@ -50,15 +50,15 @@
           <span>Privacy Policy</span>
         </nav>
         <h1>Privacy Policy</h1>
-        <p class="lead">We build apps that work on your device, not on our servers. This policy explains clearly what information our apps handle, why, who it is shared with, and the choices you have.</p>
+        <p class="lead">We build apps that work on your device. Your files reach our servers only if you choose to make an encrypted cloud backup. This policy explains clearly what information our apps handle, why, who it is shared with, and the choices you have.</p>
         <div class="doc-switch">
           <a href="terms.html">Terms of Use</a>
           <a href="privacy.html" aria-current="page">Privacy Policy</a>
         </div>
         <dl class="card meta">
-          <div><dt>Effective date</dt><dd>December 15, 2026</dd></div>
-          <div><dt>Last updated</dt><dd>December 15, 2026</dd></div>
-          <div><dt>Version</dt><dd>2.1</dd></div>
+          <div><dt>Effective date</dt><dd>December 16, 2026</dd></div>
+          <div><dt>Last updated</dt><dd>December 16, 2026</dd></div>
+          <div><dt>Version</dt><dd>2.2</dd></div>
           <div><dt>Applies to</dt><dd>All NK Studio apps</dd></div>
         </dl>
       </div>
@@ -71,6 +71,7 @@
           <li><a href="#who-we-are">Who we are</a></li>
           <li><a href="#at-a-glance">Data at a glance</a></li>
           <li><a href="#your-content">Your files stay on device</a></li>
+          <li><a href="#cloud-backup">Cloud backup</a></li>
           <li><a href="#zeis-cam">Zeis Cam</a></li>
           <li><a href="#no-account">No account required</a></li>
           <li><a href="#permissions">Device permissions</a></li>
@@ -100,7 +101,7 @@
             <span class="note">A summary for convenience — the full policy below is what applies.</span>
           </div>
           <ul>
-            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span><span><strong>Files stay on your device</strong>We never upload your documents, photos or scans to our servers.</span></li>
+            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span><span><strong>Files stay on your device</strong>They reach our servers only if you make a cloud backup, encrypted before it is sent.</span></li>
             <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="m3 3 18 18"/></svg></span><span><strong>No account, no profile</strong>We don't ask for your name, email or phone number.</span></li>
             <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></span><span><strong>Limited usage analytics</strong>Anonymous usage and crash data help us improve the Apps.</span></li>
             <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span><span><strong>You're in control</strong>Ads are personalized only if you allow tracking. We don't sell your data.</span></li>
@@ -121,7 +122,8 @@
               <table>
                 <thead><tr><th>Category</th><th>Examples</th><th>Purpose</th><th>Who processes it</th></tr></thead>
                 <tbody>
-                  <tr><td>Your content</td><td>Files, documents, photos, scans, signatures, audio and video</td><td>Providing the App's features</td><td>Your device only (and iCloud or a cloud service you connect, if you choose)</td></tr>
+                  <tr><td>Your content</td><td>Files, documents, photos, scans, signatures, audio and video</td><td>Providing the App's features</td><td>Your device only (and iCloud, a cloud service you connect or a cloud backup, if you choose)</td></tr>
+                  <tr><td>Cloud backups</td><td>An encrypted copy of your files, only when you back up to AnyFile Cloud or AnyCloud; a random device ID and your subscription's transaction ID</td><td>Moving your files to another device; limiting how often and how many backups are kept</td><td>NK Studio, on Cloudflare servers</td></tr>
                   <tr><td>Photos for online AI</td><td>A photo you choose to restore in Zeis Cam, after you agree</td><td>Photo restoration</td><td>Google (Gemini API)</td></tr>
                   <tr><td>Location</td><td>Coordinates, only while the Zeis Cam Timemark stamp is on</td><td>Printing the address and a small map on your photo</td><td>Your device and Apple (maps and address lookup)</td></tr>
                   <tr><td>Usage &amp; diagnostics</td><td>Screens opened, feature events, crashes, device model, OS version, approximate region</td><td>Improving stability and features; remote app configuration</td><td>Google Firebase</td></tr>
@@ -137,14 +139,23 @@
 
           <section id="your-content">
             <h2>Your files stay on your device <a class="anchor" href="#your-content" aria-label="Link to this section">#</a></h2>
-            <p>Files, photos, documents, scans, signatures and other content you open or create in the Apps are processed <strong>locally on your device</strong> and stored in the App's private storage — and in iCloud if you choose to use it. We do not upload your content to our servers, and we cannot see it.</p>
+            <p>Files, photos, documents, scans, signatures and other content you open or create in the Apps are processed <strong>locally on your device</strong> and stored in the App's private storage — and in iCloud if you choose to use it. We do not upload it to our servers unless you make a <a href="#cloud-backup">cloud backup</a>.</p>
             <p>Your content leaves your device only when you ask for it, for example:</p>
             <ul>
               <li>when you share or export a file to another app or service;</li>
               <li>when you import from or save to a cloud service you connect (such as Google Drive or Dropbox) — this happens directly between your device and that service, using the access you grant, and you can revoke it at any time;</li>
+              <li>when you back up to AnyFile Cloud or AnyCloud, as described in <a href="#cloud-backup">Cloud backup</a>;</li>
               <li>when you use an online feature such as translation, in which case only the text you choose to translate is sent to a third-party translation service;</li>
               <li>when you use an online AI feature in <a href="#zeis-cam">Zeis Cam</a>, in which case the photo is sent to Google after you agree.</li>
             </ul>
+          </section>
+
+          <section id="cloud-backup">
+            <h2>Cloud backup (AnyFile Cloud and AnyCloud) <a class="anchor" href="#cloud-backup" aria-label="Link to this section">#</a></h2>
+            <p>AnyFile, AnyCompressor and Zeis Cam can make a backup that you restore on another device with a 12-character code. It is called <strong>AnyFile Cloud</strong> in AnyFile and AnyCompressor, and <strong>AnyCloud</strong> in Zeis Cam. It is optional, making a backup needs a premium subscription, and nothing is sent until you start one.</p>
+            <p><strong>What is sent.</strong> The App packs the files it keeps in its own storage — in Zeis Cam, these are the photos, videos and GIFs taken with the App, their details, and your saved looks — and encrypts the package on your device with your code before sending it. With the package we receive a fingerprint (hash) of the code, the size and time of the backup, a random device ID created by the App, and the subscription information signed by Apple, which includes a transaction ID but not your name or payment details. As with any internet service, our hosting provider also sees your IP address.</p>
+            <p><strong>The code.</strong> The code is shown only to you. The server stores the fingerprint, not the code. When you restore, the App sends the code over an encrypted connection so the server can find your backup; we do not store it or use it to open your files. Anyone who has the code can restore the backup, so share it only with people you trust. If you lose the code, neither you nor we can recover the backup.</p>
+            <p><strong>Where and how long.</strong> Backups are stored with <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare</a>. A backup is deleted after it has been restored, when the same device makes a new one, when the limit for your subscription is reached, or after 30 days, whichever comes first. The random device ID, transaction ID and time of your last backup are kept after that to apply the backup limits; you can ask us to delete them.</p>
           </section>
 
           <section id="zeis-cam">
@@ -152,10 +163,11 @@
             <p>This section describes how <strong>Zeis Cam</strong> handles your information. Zeis Cam contains no ads, no third-party analytics and no tracking.</p>
             <p><strong>On your device.</strong> Framing, subject and face detection, beauty retouching, colour, text and QR code recognition, and video editing run on your iPhone or iPad. Face detection is used only to frame the shot and apply the retouching you choose; it is not used to identify anyone. Photos and videos are kept in the App's private storage, and in your photo library when they are saved there.</p>
             <p><strong>Photo restoration with Google Gemini.</strong> Restoring a photo online sends that photo to Google's Gemini API, which returns a restored version. Before the first photo is sent, the App tells you this and asks for your agreement; if you decline, nothing is sent. That agreement also covers later photos you choose to restore. Only the photo you restore and the restoration instructions are sent, without the photo's location data. The photo may show people's faces, so please restore only photos you have the right to use. We do not receive or keep a copy. Google handles the photo under its <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">Gemini API terms</a> and <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a>. The result is generated by AI and may differ from the original, which is always kept.</p>
-            <p><strong>Location for Timemark.</strong> If you turn on the Timemark stamp and allow location access, your coordinates are used to print the address, coordinates and a small map on your photo. Apple's map services receive the coordinates to look up the address and draw the map. We never receive your location. Anyone you share a stamped photo with can see what is printed on it.</p>
+            <p><strong>AnyCloud.</strong> If you back up to AnyCloud, an encrypted copy of your photos, videos, GIFs and saved looks is stored on our servers for up to 30 days. A photo's own location data, if it has any, is inside that encrypted copy. See <a href="#cloud-backup">Cloud backup</a>.</p>
+            <p><strong>Location for Timemark.</strong> If you turn on the Timemark stamp and allow location access, your coordinates are used to print the address, coordinates and a small map on your photo. Apple's map services receive the coordinates to look up the address and draw the map. We do not receive your location from this feature. Anyone you share a stamped photo with can see what is printed on it.</p>
             <p><strong>Contacts and Calendar.</strong> Zeis Cam saves a contact or event found in a photo only when you ask it to.</p>
             <p><strong>Feedback.</strong> When you send feedback, an email is prepared with your message, any photos and contact address you add, your device model, the iOS and App versions, and a technical log. You can review it, and remove the log, in the Mail window before sending.</p>
-            <p><strong>Your choices.</strong> You can simply not use photo restoration, turn off Timemark, or remove any permission in iOS <strong>Settings</strong>. Deleting the App removes its private storage, including your agreement to photo restoration.</p>
+            <p><strong>Your choices.</strong> You can simply not use photo restoration or AnyCloud, turn off Timemark, or remove any permission in iOS <strong>Settings</strong>. Deleting the App removes its private storage, including your agreement to photo restoration. A backup already in AnyCloud stays there until it is restored or 30 days have passed.</p>
           </section>
 
           <section id="no-account">
@@ -196,14 +208,14 @@
 
           <section id="purchases">
             <h2>Purchases <a class="anchor" href="#purchases" aria-label="Link to this section">#</a></h2>
-            <p>In-app purchases and subscriptions are processed by <strong>Apple</strong> through your Apple ID. We never receive your name or payment card details. We receive only the information Apple provides to confirm that a purchase or subscription is valid.</p>
+            <p>In-app purchases and subscriptions are processed by <strong>Apple</strong> through your Apple ID. We never receive your name or payment card details. We receive only the information Apple provides to confirm that a purchase or subscription is valid. When you make a <a href="#cloud-backup">cloud backup</a>, this includes a transaction ID that our server keeps to apply the backup limits.</p>
           </section>
 
           <section id="legal-bases">
             <h2>Why we process data <a class="anchor" href="#legal-bases" aria-label="Link to this section">#</a></h2>
             <p>Where data protection law requires a legal basis for processing, we rely on:</p>
             <ul>
-              <li><strong>Performance of a contract</strong> — to provide the Apps and Premium Features you have requested;</li>
+              <li><strong>Performance of a contract</strong> — to provide the Apps and Premium Features you have requested, including cloud backups;</li>
               <li><strong>Consent</strong> — for personalized advertising, tracking, notifications, location and sending a photo to an online AI feature; you can withdraw consent at any time in iOS Settings or by no longer using the feature;</li>
               <li><strong>Legitimate interests</strong> — to keep the Apps secure and stable, fix crashes and understand which features are useful, in a way that does not override your rights;</li>
               <li><strong>Legal obligations</strong> — where we must keep or disclose information to comply with the law.</li>
@@ -219,6 +231,7 @@
                 <tbody>
                   <tr><td>Apple</td><td>App distribution, purchases, iCloud, maps and address lookup</td><td><a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a></td></tr>
                   <tr><td>Google</td><td>Firebase, AdMob, Google Drive, Gemini API (Zeis Cam photo restoration)</td><td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td></tr>
+                  <tr><td>Cloudflare</td><td>Hosting for AnyFile Cloud and AnyCloud backups</td><td><a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">cloudflare.com/privacypolicy</a></td></tr>
                   <tr><td>Dropbox</td><td>Optional cloud storage you connect</td><td><a href="https://www.dropbox.com/privacy" rel="noopener">dropbox.com/privacy</a></td></tr>
                   <tr><td>Adjust</td><td>Install attribution</td><td><a href="https://www.adjust.com/terms/privacy-policy/" rel="noopener">adjust.com/terms/privacy-policy</a></td></tr>
                 </tbody>
@@ -233,13 +246,13 @@
 
           <section id="retention">
             <h2>Retention &amp; deletion <a class="anchor" href="#retention" aria-label="Link to this section">#</a></h2>
-            <p>Because your content is stored on your device, you control it: deleting a file in the App, or deleting the App, removes it from the App's storage. Content you saved to iCloud or a connected cloud service stays there until you delete it.</p>
+            <p>Because your content is stored on your device, you control it: deleting a file in the App, or deleting the App, removes it from the App's storage. Content you saved to iCloud or a connected cloud service stays there until you delete it. Backups in AnyFile Cloud or AnyCloud are kept for up to 30 days, as described in <a href="#cloud-backup">Cloud backup</a>.</p>
             <p>Usage and diagnostic data held by analytics providers is kept only as long as needed for the purposes above, according to each provider's retention settings. Support emails are kept only as long as needed to handle your request. You can ask us to delete any data related to you at any time.</p>
           </section>
 
           <section id="security">
             <h2>Security <a class="anchor" href="#security" aria-label="Link to this section">#</a></h2>
-            <p>Keeping your content on your device is our main safeguard: there is no central copy of your files for anyone to breach. The Apps rely on iOS data protection and app sandboxing, and connections to third-party services use encryption in transit. No method of storage or transmission is completely secure, so we cannot guarantee absolute security.</p>
+            <p>Keeping your content on your device is our main safeguard. If you make a cloud backup, it is encrypted on your device before it is sent. The Apps rely on iOS data protection and app sandboxing, and connections to third-party services use encryption in transit. No method of storage or transmission is completely secure, so we cannot guarantee absolute security.</p>
           </section>
 
           <section id="children">
