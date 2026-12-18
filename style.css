@@ -1637,6 +1637,7 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.028em; }
 
 .zeis-showcase { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 18px; }
 .zeis-showcase .shot.wide { grid-column: 1 / -1; }
+.zeis-showcase.cols-3 { grid-template-columns: repeat(3, 1fr); }
 .zeis-showcase .shot > button { box-shadow: 0 0 0 1px rgba(216, 199, 168, .18), 0 24px 50px -24px rgba(0, 0, 0, .8); }
 .zeis-showcase .shot figcaption { color: rgba(216, 199, 168, .7); }
 
@@ -1656,6 +1657,6 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.028em; }
 .lightbox-close svg { width: 18px; height: 18px; }
 
 @media (max-width: 760px) {
-  .zeis-showcase, .showcase-grid { grid-template-columns: 1fr; }
+  .zeis-showcase, .zeis-showcase.cols-3, .showcase-grid { grid-template-columns: 1fr; }
   .lightbox-close { top: 8px; right: 8px; }
 }
