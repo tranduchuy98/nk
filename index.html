@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NK Studio — Simple, useful apps for iPhone and iPad</title>
-  <meta name="description" content="NK Studio is an independent app studio building simple, private, native apps for the App Store: Zeis Cam, Zeis Vintage Cam, Zeis Photobooth, AnyFile, AnyCompressor, AnyPDF, Daily Quotes, Âm Lịch, GPLX 2026 and Mô Phỏng.">
+  <meta name="description" content="NK Studio is an independent app studio building simple, private, native apps for the App Store: Zeis Cam, Zeis Vintage Cam, Zeis Photobooth, AnyFile, AnyCompressor, AnyPDF, Pulse Mate Care, Daily Quotes, Âm Lịch, GPLX 2026 and Mô Phỏng.">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#05070E">
   <script>try{if(localStorage.getItem('nk-theme')==='light'){document.documentElement.dataset.theme='light';document.querySelector('meta[name=theme-color]').content='#F3F6FC';}}catch(e){}</script>
@@ -123,6 +123,7 @@
         <span class="marquee-item"><img src="assets/icon-anyfile.png" alt="">AnyFile</span>
         <span class="marquee-item"><img src="assets/icon-anycompressor.png" alt="">AnyCompressor</span>
         <span class="marquee-item"><img src="assets/icon-anypdf.png" alt="">AnyPDF</span>
+        <span class="marquee-item"><img src="assets/icon-pulsematecare.png" alt="">Pulse Mate Care<span class="m-new">SOON</span></span>
         <span class="marquee-item"><img src="assets/icon-dailyquotes.png" alt="">Daily Quotes</span>
         <span class="marquee-item"><img src="assets/icon-licham.png" alt="">Âm Lịch Việt Nam</span>
         <span class="marquee-item"><img src="assets/icon-gplx.png" alt="">GPLX 2026</span>
@@ -133,6 +134,7 @@
         <span class="marquee-item"><img src="assets/icon-anyfile.png" alt="">AnyFile</span>
         <span class="marquee-item"><img src="assets/icon-anycompressor.png" alt="">AnyCompressor</span>
         <span class="marquee-item"><img src="assets/icon-anypdf.png" alt="">AnyPDF</span>
+        <span class="marquee-item"><img src="assets/icon-pulsematecare.png" alt="">Pulse Mate Care<span class="m-new">SOON</span></span>
         <span class="marquee-item"><img src="assets/icon-dailyquotes.png" alt="">Daily Quotes</span>
         <span class="marquee-item"><img src="assets/icon-licham.png" alt="">Âm Lịch Việt Nam</span>
         <span class="marquee-item"><img src="assets/icon-gplx.png" alt="">GPLX 2026</span>
@@ -210,14 +212,14 @@
         <div class="apps-bar">
           <div class="section-head reveal">
             <span class="eyebrow">Our apps</span>
-            <h2>Ten focused tools.<br>One simple idea.</h2>
+            <h2>Focused tools.<br>One simple idea.</h2>
             <p>Each app does one job really well — available on the App Store for iPhone and iPad.</p>
           </div>
           <div class="filter-tabs reveal" role="tablist" aria-label="Filter apps">
-            <button class="filter-tab active" type="button" role="tab" aria-selected="true" data-filter="all">All <span>10</span></button>
+            <button class="filter-tab active" type="button" role="tab" aria-selected="true" data-filter="all">All <span>11</span></button>
             <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="camera">Camera <span>3</span></button>
             <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="files">Files &amp; PDF <span>3</span></button>
-            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="life">Lifestyle <span>2</span></button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="life">Lifestyle <span>3</span></button>
             <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="edu">Education <span>2</span></button>
           </div>
         </div>
@@ -290,7 +292,15 @@
             <h3>Âm Lịch Việt Nam</h3>
             <p>Vietnamese lunar calendar with holidays, good days, events, to-dos and widgets.</p>
           </article>
-          <article class="card app span-3 reveal" data-cat="edu" style="--accent:#C9930F">
+          <article class="card app reveal" data-cat="life" style="--accent:#0A84FF">
+            <div class="app-top">
+              <img class="app-icon" src="assets/icon-pulsematecare.png" alt="Pulse Mate Care app icon" width="76" height="76">
+              <div class="app-pills"><span class="new-pill">Coming soon</span><span class="cat">Health</span></div>
+            </div>
+            <h3>Pulse Mate Care</h3>
+            <p>Log blood pressure, heart rate, blood sugar and sleep, with clear trends kept on your device.</p>
+          </article>
+          <article class="card app reveal" data-cat="edu" style="--accent:#C9930F; --d:0.06s">
             <div class="app-top">
               <img class="app-icon" src="assets/icon-gplx.png" alt="GPLX 2026 app icon" width="76" height="76">
               <div class="app-pills"><span class="cat">Education</span></div>
@@ -299,7 +309,7 @@
             <p>Prepare for the Vietnamese driving license theory test with the full question bank and mock exams.</p>
             <ul class="tags"><li>Full question bank</li><li>Mock exams</li></ul>
           </article>
-          <article class="card app span-3 reveal" data-cat="edu" style="--accent:#F08A00; --d:0.06s">
+          <article class="card app reveal" data-cat="edu" style="--accent:#F08A00; --d:0.12s">
             <div class="app-top">
               <img class="app-icon" src="assets/icon-mophong.png" alt="Mô Phỏng app icon" width="76" height="76">
               <div class="app-pills"><span class="cat">Education</span></div>
@@ -443,6 +453,7 @@
             <li><a href="#apps">AnyPDF</a></li>
             <li><a href="#apps">AnyFile</a></li>
             <li><a href="#apps">AnyCompressor</a></li>
+            <li><a href="#apps">Pulse Mate Care</a></li>
             <li><a href="#apps">Daily Quotes</a></li>
           </ul>
         </div>
