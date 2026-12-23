@@ -1175,6 +1175,7 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.028em; }
   font: 500 11.5px/1 var(--font-mono);
   color: var(--label3);
 }
+.app.span-6 { grid-column: span 6; }
 .app.span-4 { grid-column: span 4; }
 .app.span-3 { grid-column: span 3; }
 .app.feature h3 { font-size: clamp(26px, 3vw, 34px); }
