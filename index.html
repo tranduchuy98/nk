@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NK Studio — Simple, useful apps for iPhone and iPad</title>
-  <meta name="description" content="NK Studio is an independent app studio building simple, private, native apps for the App Store: Zeis Cam, Zeis Vintage Cam, Zeis Photobooth, AnyFile, AnyCompressor, AnyPDF, Pulse Mate Care, Skyway Relay, Daily Quotes, Âm Lịch, GPLX 2026 and Mô Phỏng.">
+  <meta name="description" content="NK Studio is an independent app studio building simple, private, native apps for the App Store: NK Calorie, Zeis Cam, Zeis Vintage Cam, Zeis Photobooth, AnyFile, AnyCompressor, AnyPDF, Pulse Mate Care, Skyway Relay, Daily Quotes, Âm Lịch, GPLX 2026 and Mô Phỏng.">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#05070E">
   <script>try{if(localStorage.getItem('nk-theme')==='light'){document.documentElement.dataset.theme='light';document.querySelector('meta[name=theme-color]').content='#F3F6FC';}}catch(e){}</script>
@@ -35,6 +35,7 @@
       </a>
       <nav class="nav-links" aria-label="Main">
         <a class="nav-zeis" href="#zeis">Zeis</a>
+        <a href="#nk-calorie">NK Calorie</a>
         <a href="#apps">Apps</a>
         <a class="hide-sm" href="#privacy">Privacy</a>
         <a class="hide-sm" href="#principles">Studio</a>
@@ -80,21 +81,21 @@
           <div class="board">
             <div class="board-status"><span>9:41</span><span class="board-island"></span><i><b></b></i></div>
             <div class="board-grid">
+              <figure class="is-new"><img src="assets/icon-nkcalorie.png" alt=""><figcaption>NK Calorie</figcaption></figure>
               <figure class="is-new"><img src="assets/icon-zeiscam.png" alt=""><figcaption>Zeis Cam</figcaption></figure>
               <figure class="is-new"><img src="assets/icon-zeisvintagecam.png" alt=""><figcaption>Zeis Vintage</figcaption></figure>
               <figure class="is-new"><img src="assets/icon-zeisphotobooth.png" alt=""><figcaption>Photobooth</figcaption></figure>
-              <figure><img src="assets/icon-anypdf.png" alt=""><figcaption>AnyPDF</figcaption></figure>
               <div class="board-widget">
-                <div class="bw-top"><span><i></i>On-device</span><span>Zeis</span></div>
-                <div class="bw-main">Optical engine ready</div>
+                <div class="bw-top"><span><i></i>On-device</span><span>NK Studio</span></div>
+                <div class="bw-main">Precision apps ready</div>
                 <div class="bw-bars"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
               </div>
+              <figure><img src="assets/icon-anypdf.png" alt=""><figcaption>AnyPDF</figcaption></figure>
               <figure><img src="assets/icon-anyfile.png" alt=""><figcaption>AnyFile</figcaption></figure>
               <figure><img src="assets/icon-anycompressor.png" alt=""><figcaption>AnyCompressor</figcaption></figure>
               <figure><img src="assets/icon-dailyquotes.png" alt=""><figcaption>Daily Quotes</figcaption></figure>
               <figure><img src="assets/icon-licham.png" alt=""><figcaption>Âm Lịch</figcaption></figure>
               <figure><img src="assets/icon-gplx.png" alt=""><figcaption>GPLX 2026</figcaption></figure>
-              <figure><img src="assets/icon-mophong.png" alt=""><figcaption>Mô Phỏng</figcaption></figure>
             </div>
             <div class="board-dots"><span></span><span></span></div>
           </div>
@@ -117,6 +118,7 @@
     <!-- Marquee -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee-track">
+        <span class="marquee-item"><img src="assets/icon-nkcalorie.png" alt="">NK Calorie<span class="m-new">NEW</span></span>
         <span class="marquee-item"><img src="assets/icon-zeiscam.png" alt="">Zeis Cam<span class="m-new">NEW</span></span>
         <span class="marquee-item"><img src="assets/icon-zeisvintagecam.png" alt="">Zeis VintageCam<span class="m-new">NEW</span></span>
         <span class="marquee-item"><img src="assets/icon-zeisphotobooth.png" alt="">Zeis Photobooth<span class="m-new">NEW</span></span>
@@ -129,6 +131,7 @@
         <span class="marquee-item"><img src="assets/icon-licham.png" alt="">Âm Lịch Việt Nam</span>
         <span class="marquee-item"><img src="assets/icon-gplx.png" alt="">GPLX 2026</span>
         <span class="marquee-item"><img src="assets/icon-mophong.png" alt="">Mô Phỏng GPLX</span>
+        <span class="marquee-item"><img src="assets/icon-nkcalorie.png" alt="">NK Calorie<span class="m-new">NEW</span></span>
         <span class="marquee-item"><img src="assets/icon-zeiscam.png" alt="">Zeis Cam<span class="m-new">NEW</span></span>
         <span class="marquee-item"><img src="assets/icon-zeisvintagecam.png" alt="">Zeis VintageCam<span class="m-new">NEW</span></span>
         <span class="marquee-item"><img src="assets/icon-zeisphotobooth.png" alt="">Zeis Photobooth<span class="m-new">NEW</span></span>
@@ -218,16 +221,27 @@
             <p>Each app does one job really well — available on the App Store for iPhone and iPad.</p>
           </div>
           <div class="filter-tabs reveal" role="tablist" aria-label="Filter apps">
-            <button class="filter-tab active" type="button" role="tab" aria-selected="true" data-filter="all">All <span>12</span></button>
+            <button class="filter-tab active" type="button" role="tab" aria-selected="true" data-filter="all">All <span>13</span></button>
             <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="camera">Camera <span>3</span></button>
             <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="files">Files &amp; PDF <span>3</span></button>
-            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="life">Lifestyle <span>3</span></button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="life">Lifestyle <span>4</span></button>
             <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="edu">Education <span>2</span></button>
             <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="game">Games <span>1</span></button>
           </div>
         </div>
 
         <div class="bento">
+          <article class="card app span-6 feature reveal" data-cat="life" style="--accent:#D8C7A8">
+            <div class="feature-art" aria-hidden="true"></div>
+            <div class="app-top">
+              <img class="app-icon" src="assets/icon-nkcalorie.png" alt="NK Calorie app icon" width="96" height="96">
+              <div class="app-pills"><span class="new-pill">New</span><span class="cat">Health</span></div>
+            </div>
+            <h3><a href="#nk-calorie">NK Calorie</a></h3>
+            <p>Know what you eat — take a photo of any dish for instant AI calories, macros, micronutrients, weekly summaries, Apple Health &amp; Apple Watch sync.</p>
+            <ul class="tags"><li>AI Food Scan</li><li>Macros &amp; Vitamins</li><li>Weekly Summary</li><li>Apple Watch</li><li>Widgets</li></ul>
+            <div class="app-foot"><span>iPhone &amp; Apple Watch</span><span>No ads · No account</span></div>
+          </article>
           <article class="card app span-4 feature reveal" data-cat="files" style="--accent:#2F6BFF">
             <div class="feature-art" aria-hidden="true"></div>
             <div class="app-top">
@@ -332,6 +346,51 @@
             <ul class="tags"><li>110 levels</li><li>11 worlds</li><li>13 heroes</li><li>Endless mode</li></ul>
             <div class="app-foot"><span>Plays offline</span><span>No ads</span></div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NK Calorie -->
+    <section id="nk-calorie" class="section">
+      <div class="wrap">
+        <div class="nkc-stage reveal">
+          <div class="nkc-phone">
+            <video class="nkc-video" controls playsinline preload="metadata" poster="assets/shots/nkcalorie-poster.webp" width="720" height="1280" aria-label="NK Calorie app preview video">
+              <source src="assets/nkcalorie-trailer.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="nkc-copy">
+            <div class="nkc-brand">
+              <img class="nkc-icon" src="assets/icon-nkcalorie.png" alt="NK Calorie app icon" width="64" height="64">
+              <span class="nkc-kicker"><i></i>New · Health &amp; Nutrition</span>
+            </div>
+            <h2>NK Calorie.<br><span>Know what you eat.</span></h2>
+            <p class="nkc-lead">Take a photo of your plate and let AI estimate calories, macros and micronutrients in seconds. Track daily energy, blood pressure, blood sugar, sleep and weight in one calm, private diary across iPhone, Apple Watch and Widgets.</p>
+            <ul class="nkc-points">
+              <li><strong>AI Photo &amp; Barcode Scan</strong><span>Instant breakdown of every food on your plate</span></li>
+              <li><strong>Down to the Vitamins</strong><span>Protein, carbs, fat, sodium, sugar &amp; minerals</span></li>
+              <li><strong>Weekly AI Summary</strong><span>Clear weekly insights written from your diary</span></li>
+              <li><strong>Apple Health &amp; Watch</strong><span>Live watch chronograph, Home &amp; Lock Screen widgets</span></li>
+            </ul>
+            <div class="nkc-actions">
+              <a class="btn btn-primary" href="https://apps.apple.com/app/id6851738213" target="_blank" rel="noopener">View on App Store
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="privacy.html#nk-calorie">Privacy details</a>
+            </div>
+            <p class="nkc-note">No ads · No account required · Calories are AI estimates, not medical advice.</p>
+          </div>
+        </div>
+
+        <div class="showcase-grid cols-4">
+          <figure class="shot reveal"><button type="button" data-zoom="assets/shots/nkcalorie-1.webp" aria-label="Enlarge NK Calorie screenshot: See what's on your plate"><img src="assets/shots/nkcalorie-1.webp" alt="NK Calorie — See what's on your plate. Take a photo, AI estimates the calories" width="920" height="1999" loading="lazy"></button><figcaption>See what’s on your plate</figcaption></figure>
+          <figure class="shot reveal" style="--d:.06s"><button type="button" data-zoom="assets/shots/nkcalorie-2.webp" aria-label="Enlarge NK Calorie screenshot: Calories and macros in one moment"><img src="assets/shots/nkcalorie-2.webp" alt="NK Calorie — Calories and macros, in one moment. Every food on the plate counted for you" width="920" height="1999" loading="lazy"></button><figcaption>Calories &amp; macros counted</figcaption></figure>
+          <figure class="shot reveal" style="--d:.12s"><button type="button" data-zoom="assets/shots/nkcalorie-3.webp" aria-label="Enlarge NK Calorie screenshot: Your day at a glance"><img src="assets/shots/nkcalorie-3.webp" alt="NK Calorie — Your day, at a glance. Daily energy dial, micronutrients and vitals" width="920" height="1999" loading="lazy"></button><figcaption>Your day, at a glance</figcaption></figure>
+          <figure class="shot reveal" style="--d:.18s"><button type="button" data-zoom="assets/shots/nkcalorie-4.webp" aria-label="Enlarge NK Calorie screenshot: Down to the vitamins"><img src="assets/shots/nkcalorie-4.webp" alt="NK Calorie — Down to the vitamins. Full nutrition for every food" width="920" height="1999" loading="lazy"></button><figcaption>Down to the vitamins</figcaption></figure>
+          <figure class="shot reveal"><button type="button" data-zoom="assets/shots/nkcalorie-5.webp" aria-label="Enlarge NK Calorie screenshot: Every meal kept with care"><img src="assets/shots/nkcalorie-5.webp" alt="NK Calorie — Every meal, kept with care. Daily diary with barcode, search or photo" width="920" height="1999" loading="lazy"></button><figcaption>Every meal, kept with care</figcaption></figure>
+          <figure class="shot reveal" style="--d:.06s"><button type="button" data-zoom="assets/shots/nkcalorie-6.webp" aria-label="Enlarge NK Calorie screenshot: Your week in clear words"><img src="assets/shots/nkcalorie-6.webp" alt="NK Calorie — Your week, in clear words. Weekly AI summary of your nutrition" width="920" height="1999" loading="lazy"></button><figcaption>Your week, in clear words</figcaption></figure>
+          <figure class="shot reveal" style="--d:.12s"><button type="button" data-zoom="assets/shots/nkcalorie-7.webp" aria-label="Enlarge NK Calorie screenshot: Food and health side by side"><img src="assets/shots/nkcalorie-7.webp" alt="NK Calorie — Food and health, side by side. Blood pressure, blood sugar, sleep and weight" width="920" height="1999" loading="lazy"></button><figcaption>Food &amp; health, side by side</figcaption></figure>
+          <figure class="shot reveal" style="--d:.18s"><button type="button" data-zoom="assets/shots/nkcalorie-8.webp" aria-label="Enlarge NK Calorie screenshot: Always within reach"><img src="assets/shots/nkcalorie-8.webp" alt="NK Calorie — Always within reach. Widgets for your Home and Lock Screen" width="920" height="1999" loading="lazy"></button><figcaption>Home &amp; Lock Screen widgets</figcaption></figure>
         </div>
       </div>
     </section>
@@ -488,6 +547,7 @@
         <div class="footer-col">
           <h4>Apps</h4>
           <ul>
+            <li><a href="#nk-calorie">NK Calorie</a></li>
             <li><a href="#apps">AnyPDF</a></li>
             <li><a href="#apps">AnyFile</a></li>
             <li><a href="#apps">AnyCompressor</a></li>

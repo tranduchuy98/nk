@@ -1647,6 +1647,133 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.028em; }
 .showcase-grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
 .trailer { display: block; width: 100%; height: auto; margin-bottom: 20px; border-radius: 20px; background: #000; }
 
+/* ───────── NK Calorie Flagship Showcase ───────── */
+.nkc-stage {
+  display: grid;
+  grid-template-columns: minmax(250px, 316px) minmax(0, 1fr);
+  gap: 36px;
+  align-items: center;
+  padding: 32px;
+  margin-bottom: 24px;
+  border-radius: var(--r-lg);
+  background: var(--card);
+  box-shadow: inset 0 0 0 .5px var(--sep-strong), var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+.nkc-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(620px 380px at 14% 12%, rgba(216, 199, 168, .12), transparent 65%);
+}
+.nkc-phone {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 316px;
+  margin: 0 auto;
+  padding: 8px;
+  border-radius: 34px;
+  background: linear-gradient(155deg, rgba(255, 255, 255, .14), rgba(255, 255, 255, .03));
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12), 0 28px 64px -22px rgba(0, 0, 0, .72);
+}
+:root[data-theme="light"] .nkc-phone {
+  background: linear-gradient(155deg, #27272A, #121214);
+  box-shadow: 0 24px 54px -20px rgba(11, 16, 32, .35);
+}
+.nkc-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border-radius: 26px;
+  background: #0B0B0D;
+  object-fit: cover;
+}
+.nkc-copy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.nkc-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.nkc-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  box-shadow: 0 10px 26px -10px rgba(0, 0, 0, .55), inset 0 0 0 .5px rgba(255, 255, 255, .18);
+  flex-shrink: 0;
+}
+.nkc-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font: 600 11.5px/1 var(--font-mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--zeis-gold);
+}
+:root[data-theme="light"] .nkc-kicker { color: #8A6F3E; }
+.nkc-kicker i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.nkc-copy h2 {
+  font: 800 clamp(28px, 3.6vw, 42px)/1.08 var(--font-display);
+  letter-spacing: -.03em;
+  color: var(--label);
+}
+.nkc-copy h2 span { color: var(--label2); }
+.nkc-lead {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--label2);
+  max-width: 56ch;
+}
+.nkc-points {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  list-style: none;
+}
+.nkc-points li {
+  padding: 13px 14px;
+  border-radius: 14px;
+  background: var(--card-2);
+  box-shadow: inset 0 0 0 .5px var(--sep);
+}
+.nkc-points strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--label);
+  margin-bottom: 2px;
+}
+.nkc-points span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--label2);
+}
+.nkc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 2px;
+}
+.nkc-note {
+  font: 500 12px/1.5 var(--font-mono);
+  color: var(--label3);
+}
+
 .lightbox {
   margin: auto; padding: 0; border: 0; background: transparent;
   max-width: min(96vw, 1800px); max-height: 92vh; overflow: visible;
@@ -1660,8 +1787,13 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.028em; }
 }
 .lightbox-close svg { width: 18px; height: 18px; }
 
+@media (max-width: 900px) {
+  .nkc-stage { grid-template-columns: 1fr; padding: 22px; gap: 24px; }
+  .nkc-phone { max-width: 280px; }
+}
 @media (max-width: 760px) {
   .zeis-showcase, .zeis-showcase.cols-3, .showcase-grid { grid-template-columns: 1fr; }
   .showcase-grid.cols-4 { grid-template-columns: 1fr 1fr; }
+  .nkc-points { grid-template-columns: 1fr; }
   .lightbox-close { top: 8px; right: 8px; }
 }
