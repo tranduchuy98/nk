@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NK Studio — Simple, useful apps for iPhone and iPad</title>
-  <meta name="description" content="NK Studio is an independent app studio building simple, private, native apps for the App Store: NK Calorie, Zeis Cam, Zeis Vintage Cam, Zeis Photobooth, AnyFile, AnyCompressor, AnyPDF, Pulse Mate Care, Skyway Relay, Daily Quotes, Âm Lịch, GPLX 2026 and Mô Phỏng.">
+  <meta name="description" content="NK Studio is an independent app studio building simple, private, native apps for the App Store: NK Cube, NK Calorie, Zeis Cam, Zeis Vintage Cam, Zeis Photobooth, AnyFile, AnyCompressor, AnyPDF, Pulse Mate Care, Skyway Relay, Daily Quotes, Âm Lịch, GPLX 2026 and Mô Phỏng.">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#05070E">
   <script>try{if(localStorage.getItem('nk-theme')==='light'){document.documentElement.dataset.theme='light';document.querySelector('meta[name=theme-color]').content='#F3F6FC';}}catch(e){}</script>
@@ -36,6 +36,7 @@
       <nav class="nav-links" aria-label="Main">
         <a class="nav-zeis" href="#zeis">Zeis</a>
         <a href="#nk-calorie">NK Calorie</a>
+        <a href="#nk-cube">NK Cube</a>
         <a href="#apps">Apps</a>
         <a class="hide-sm" href="#privacy">Privacy</a>
         <a class="hide-sm" href="#principles">Studio</a>
@@ -81,10 +82,10 @@
           <div class="board">
             <div class="board-status"><span>9:41</span><span class="board-island"></span><i><b></b></i></div>
             <div class="board-grid">
+              <figure class="is-new"><img src="assets/icon-nkcube.png" alt=""><figcaption>NK Cube</figcaption></figure>
               <figure class="is-new"><img src="assets/icon-nkcalorie.png" alt=""><figcaption>NK Calorie</figcaption></figure>
               <figure class="is-new"><img src="assets/icon-zeiscam.png" alt=""><figcaption>Zeis Cam</figcaption></figure>
               <figure class="is-new"><img src="assets/icon-zeisvintagecam.png" alt=""><figcaption>Zeis Vintage</figcaption></figure>
-              <figure class="is-new"><img src="assets/icon-zeisphotobooth.png" alt=""><figcaption>Photobooth</figcaption></figure>
               <div class="board-widget">
                 <div class="bw-top"><span><i></i>On-device</span><span>NK Studio</span></div>
                 <div class="bw-main">Precision apps ready</div>
@@ -118,6 +119,7 @@
     <!-- Marquee -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee-track">
+        <span class="marquee-item"><img src="assets/icon-nkcube.png" alt="">NK Cube<span class="m-new">NEW</span></span>
         <span class="marquee-item"><img src="assets/icon-nkcalorie.png" alt="">NK Calorie<span class="m-new">NEW</span></span>
         <span class="marquee-item"><img src="assets/icon-zeiscam.png" alt="">Zeis Cam<span class="m-new">NEW</span></span>
         <span class="marquee-item"><img src="assets/icon-zeisvintagecam.png" alt="">Zeis VintageCam<span class="m-new">NEW</span></span>
@@ -128,9 +130,10 @@
         <span class="marquee-item"><img src="assets/icon-pulsematecare.png" alt="">Pulse Mate Care<span class="m-new">SOON</span></span>
         <span class="marquee-item"><img src="assets/icon-junctionrun.png" alt="">Skyway Relay<span class="m-new">SOON</span></span>
         <span class="marquee-item"><img src="assets/icon-dailyquotes.png" alt="">Daily Quotes</span>
-        <span class="marquee-item"><img src="assets/icon-licham.png" alt="">Âm Lịch Việt Nam</span>
+        <span class="marquee-item"><img src="assets/icon-licham.png" alt="">Âm Lịch Việt Nam<span class="m-new">UPDATED</span></span>
         <span class="marquee-item"><img src="assets/icon-gplx.png" alt="">GPLX 2026</span>
         <span class="marquee-item"><img src="assets/icon-mophong.png" alt="">Mô Phỏng GPLX</span>
+        <span class="marquee-item"><img src="assets/icon-nkcube.png" alt="">NK Cube<span class="m-new">NEW</span></span>
         <span class="marquee-item"><img src="assets/icon-nkcalorie.png" alt="">NK Calorie<span class="m-new">NEW</span></span>
         <span class="marquee-item"><img src="assets/icon-zeiscam.png" alt="">Zeis Cam<span class="m-new">NEW</span></span>
         <span class="marquee-item"><img src="assets/icon-zeisvintagecam.png" alt="">Zeis VintageCam<span class="m-new">NEW</span></span>
@@ -141,7 +144,7 @@
         <span class="marquee-item"><img src="assets/icon-pulsematecare.png" alt="">Pulse Mate Care<span class="m-new">SOON</span></span>
         <span class="marquee-item"><img src="assets/icon-junctionrun.png" alt="">Skyway Relay<span class="m-new">SOON</span></span>
         <span class="marquee-item"><img src="assets/icon-dailyquotes.png" alt="">Daily Quotes</span>
-        <span class="marquee-item"><img src="assets/icon-licham.png" alt="">Âm Lịch Việt Nam</span>
+        <span class="marquee-item"><img src="assets/icon-licham.png" alt="">Âm Lịch Việt Nam<span class="m-new">UPDATED</span></span>
         <span class="marquee-item"><img src="assets/icon-gplx.png" alt="">GPLX 2026</span>
         <span class="marquee-item"><img src="assets/icon-mophong.png" alt="">Mô Phỏng GPLX</span>
       </div>
@@ -221,12 +224,12 @@
             <p>Each app does one job really well — available on the App Store for iPhone and iPad.</p>
           </div>
           <div class="filter-tabs reveal" role="tablist" aria-label="Filter apps">
-            <button class="filter-tab active" type="button" role="tab" aria-selected="true" data-filter="all">All <span>13</span></button>
+            <button class="filter-tab active" type="button" role="tab" aria-selected="true" data-filter="all">All <span>14</span></button>
             <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="camera">Camera <span>3</span></button>
             <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="files">Files &amp; PDF <span>3</span></button>
             <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="life">Lifestyle <span>4</span></button>
             <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="edu">Education <span>2</span></button>
-            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="game">Games <span>1</span></button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="game">Games <span>2</span></button>
           </div>
         </div>
 
@@ -304,10 +307,11 @@
           <article class="card app reveal" data-cat="life" style="--accent:#D9362B; --d:0.12s">
             <div class="app-top">
               <img class="app-icon" src="assets/icon-licham.png" alt="Âm Lịch app icon" width="76" height="76">
-              <div class="app-pills"><span class="cat">Reference</span></div>
+              <div class="app-pills"><span class="new-pill is-updated">Updated</span><span class="cat">Reference</span></div>
             </div>
-            <h3>Âm Lịch Việt Nam</h3>
-            <p>Vietnamese lunar calendar with holidays, good days, events, to-dos and widgets.</p>
+            <h3><a href="#am-lich">Âm Lịch Việt Nam</a></h3>
+            <p>Vietnamese lunar calendar now personalized with homeowner age, first-foot lookup, annual stars, departure directions and Apple Calendar sync.</p>
+            <ul class="tags"><li>Xông nhà</li><li>Sao hạn</li><li>Xuất hành</li><li>Apple Calendar</li></ul>
           </article>
           <article class="card app reveal" data-cat="life" style="--accent:#0A84FF">
             <div class="app-top">
@@ -335,7 +339,18 @@
             <p>Practice all 120 hazard-perception simulation situations of the Vietnamese driving test.</p>
             <ul class="tags"><li>120 situations</li><li>Hazard perception</li></ul>
           </article>
-          <article class="card app span-6 feature reveal" data-cat="game" style="--accent:#D9452F">
+          <article class="card app span-3 feature reveal" data-cat="game" style="--accent:#34D399">
+            <div class="feature-art" aria-hidden="true"></div>
+            <div class="app-top">
+              <img class="app-icon" src="assets/icon-nkcube.png" alt="NK Cube app icon" width="96" height="96">
+              <div class="app-pills"><span class="new-pill">New</span><span class="cat">Game</span></div>
+            </div>
+            <h3><a href="#nk-cube">NK Cube</a></h3>
+            <p>3D twisty puzzles in a calm Graphite Matte studio — Cube, Pyramid and Dodecahedron up to 10×10, plus camera 3×3 scanning and step-by-step solving.</p>
+            <ul class="tags"><li>Cube · Pyramid · Dodeca</li><li>Camera 3×3 Solver</li><li>Ao5 &amp; Ao12</li><li>Drafts</li></ul>
+            <div class="app-foot"><span>Plays offline</span><span>No ads · No account</span></div>
+          </article>
+          <article class="card app span-3 feature reveal" data-cat="game" style="--accent:#D9452F; --d:0.06s">
             <div class="feature-art" aria-hidden="true"></div>
             <div class="app-top">
               <img class="app-icon" src="assets/icon-junctionrun.png" alt="Skyway Relay app icon" width="96" height="96">
@@ -391,6 +406,97 @@
           <figure class="shot reveal" style="--d:.06s"><button type="button" data-zoom="assets/shots/nkcalorie-6.webp" aria-label="Enlarge NK Calorie screenshot: Your week in clear words"><img src="assets/shots/nkcalorie-6.webp" alt="NK Calorie — Your week, in clear words. Weekly AI summary of your nutrition" width="920" height="1999" loading="lazy"></button><figcaption>Your week, in clear words</figcaption></figure>
           <figure class="shot reveal" style="--d:.12s"><button type="button" data-zoom="assets/shots/nkcalorie-7.webp" aria-label="Enlarge NK Calorie screenshot: Food and health side by side"><img src="assets/shots/nkcalorie-7.webp" alt="NK Calorie — Food and health, side by side. Blood pressure, blood sugar, sleep and weight" width="920" height="1999" loading="lazy"></button><figcaption>Food &amp; health, side by side</figcaption></figure>
           <figure class="shot reveal" style="--d:.18s"><button type="button" data-zoom="assets/shots/nkcalorie-8.webp" aria-label="Enlarge NK Calorie screenshot: Always within reach"><img src="assets/shots/nkcalorie-8.webp" alt="NK Calorie — Always within reach. Widgets for your Home and Lock Screen" width="920" height="1999" loading="lazy"></button><figcaption>Home &amp; Lock Screen widgets</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- NK Cube -->
+    <section id="nk-cube" class="section">
+      <div class="wrap">
+        <div class="cube-stage reveal">
+          <div class="cube-visual">
+            <figure class="shot">
+              <button type="button" data-zoom="assets/shots/nkcube-showcase.webp" aria-label="Enlarge NK Cube 3D puzzle showcase">
+                <img src="assets/shots/nkcube-showcase.webp" alt="NK Cube — 3D Cube, Pyramid and Dodecahedron twisty puzzles in Graphite Matte studio" width="1200" height="900" loading="lazy">
+              </button>
+            </figure>
+          </div>
+          <div class="nkc-copy">
+            <div class="nkc-brand">
+              <img class="nkc-icon" src="assets/icon-nkcube.png" alt="NK Cube app icon" width="64" height="64">
+              <span class="cube-kicker"><i></i>New · 3D Twisty Puzzles</span>
+            </div>
+            <h2>NK Cube.<br><span>Twist, scan &amp; solve in 3D.</span></h2>
+            <p class="nkc-lead">Three families of 3D twisty puzzles — Cube, Pyramid and Dodecahedron — from 2×2 all the way to 10×10, presented on a calm Graphite Matte studio canvas with responsive finger turns, on-device camera scanning and a built-in step-by-step solver.</p>
+            <ul class="nkc-points">
+              <li><strong>Three Puzzle Families</strong><span>Cube &amp; Pyramid (2×2–10×10) and Dodecahedron (2×2–7×7)</span></li>
+              <li><strong>Camera 3×3 Scan &amp; Solve</strong><span>Scan a real 3×3 cube on-device and follow guided 3D turns</span></li>
+              <li><strong>3D Hints &amp; Auto-Solver</strong><span>Instant next-move arrows and step-by-step playback speed control</span></li>
+              <li><strong>Timer, Records &amp; Drafts</strong><span>Best, Ao5 &amp; Ao12 stats plus saved drafts to pause and resume anytime</span></li>
+            </ul>
+            <div class="nkc-actions">
+              <a class="btn btn-ghost" href="privacy.html#nk-cube">Privacy details</a>
+              <a class="btn btn-secondary" href="#contact">Ask about NK Cube</a>
+            </div>
+            <p class="nkc-note">No ads · No account · Plays offline · iPhone, iPad &amp; iPhone Duo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Âm Lịch Việt Nam Update -->
+    <section id="am-lich" class="section">
+      <div class="wrap">
+        <div class="lich-shell reveal">
+          <div class="lich-head">
+            <div>
+              <div class="lich-brand">
+                <img class="nkc-icon" src="assets/icon-licham.png" alt="Âm Lịch Việt Nam app icon" width="64" height="64">
+                <span class="lich-kicker"><i></i>Major Update · Vietnamese Lunar Calendar</span>
+              </div>
+              <h2>Âm Lịch Việt Nam.<br><span>Ready for the new lunar year.</span></h2>
+              <p class="lich-lead">A major update built around the homeowner’s birth year — bringing traditional Tết lookups, daily departure directions, sharper lunar leap-month accuracy and Apple Calendar sync together in one clean Vietnamese calendar.</p>
+            </div>
+            <a class="btn btn-primary" href="https://apps.apple.com/app/id6755295313" target="_blank" rel="noopener">View on App Store
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+          <ul class="lich-points">
+            <li>
+              <span class="lich-tag">Tuổi gia chủ</span>
+              <strong>Personalized Owner Profile</strong>
+              <span>Set your Solar or Lunar birthday once during setup so traditional readings adapt automatically to your birth year.</span>
+            </li>
+            <li>
+              <span class="lich-tag">Tuổi xông nhà</span>
+              <strong>First-Foot Compatibility</strong>
+              <span>Find auspicious first-footing ages for New Year’s Day tailored specifically to the homeowner’s zodiac and element.</span>
+            </li>
+            <li>
+              <span class="lich-tag">Sao hạn &amp; Tử vi</span>
+              <strong>Annual Stars &amp; Horoscope</strong>
+              <span>Check yearly governing stars (Cửu Diệu), annual fortune indicators and traditional Vietnamese horoscope guidance.</span>
+            </li>
+            <li>
+              <span class="lich-tag">Hướng xuất hành</span>
+              <strong>Daily Departure Directions</strong>
+              <span>Auspicious departure directions now appear directly on every daily card alongside Hoàng Đạo hours and good-day search.</span>
+            </li>
+            <li>
+              <span class="lich-tag">Sự kiện &amp; Lịch iOS</span>
+              <strong>Smarter Events &amp; Calendar Sync</strong>
+              <span>Reliable recurring solar &amp; lunar events, Apple Calendar integration on iOS 17+, and separate alerts for holidays vs. auspicious days.</span>
+            </li>
+            <li>
+              <span class="lich-tag">+17 ngày lễ</span>
+              <strong>Expanded Holidays &amp; Larger Type</strong>
+              <span>17 newly added holidays, fixed leap-month and 29-day Chạp Giao Thừa dates, plus adjustable larger text and Home Screen widgets.</span>
+            </li>
+          </ul>
+          <div class="lich-foot">
+            <p class="nkc-note">iPhone &amp; iPad · Home Screen widgets · Solar &amp; Lunar reminders · Apple Calendar sync.</p>
+            <a class="btn btn-ghost" href="privacy.html">Privacy Policy</a>
+          </div>
         </div>
       </div>
     </section>
@@ -558,9 +664,10 @@
         <div class="footer-col">
           <h4>&nbsp;</h4>
           <ul>
-            <li><a href="#apps">Âm Lịch Việt Nam</a></li>
+            <li><a href="#am-lich">Âm Lịch Việt Nam</a></li>
             <li><a href="#apps">GPLX 2026</a></li>
             <li><a href="#apps">Mô Phỏng GPLX</a></li>
+            <li><a href="#nk-cube">NK Cube</a></li>
             <li><a href="#skyway-relay">Skyway Relay</a></li>
           </ul>
         </div>

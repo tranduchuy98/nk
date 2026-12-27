@@ -1147,6 +1147,9 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.028em; }
   padding: 6px 9px;
   border-radius: 999px;
 }
+.new-pill.is-updated {
+  background: linear-gradient(135deg, #D97706, #B45309);
+}
 
 .app h3 { font-size: 23px; font-weight: 700; margin-top: auto; padding-top: 24px; }
 .app h3 a { color: inherit; }
@@ -1774,6 +1777,158 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.028em; }
   color: var(--label3);
 }
 
+/* ───────── NK Cube Flagship Showcase ───────── */
+.cube-stage {
+  display: grid;
+  grid-template-columns: minmax(320px, 500px) minmax(0, 1fr);
+  gap: 36px;
+  align-items: center;
+  padding: 32px;
+  border-radius: var(--r-lg);
+  background: var(--card);
+  box-shadow: inset 0 0 0 .5px var(--sep-strong), var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+.cube-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(560px 360px at 14% 20%, rgba(52, 211, 153, .11), transparent 65%),
+    radial-gradient(520px 340px at 88% 85%, rgba(148, 163, 184, .10), transparent 65%);
+}
+.cube-visual {
+  position: relative;
+  z-index: 1;
+}
+.cube-visual .shot > button {
+  border-radius: 24px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .1), 0 28px 64px -26px rgba(0, 0, 0, .75);
+}
+.cube-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font: 600 11.5px/1 var(--font-mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #34D399;
+}
+:root[data-theme="light"] .cube-kicker { color: #059669; }
+.cube-kicker i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+/* ───────── Âm Lịch Việt Nam Update Showcase ───────── */
+.lich-shell {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(28px, 4vw, 44px);
+  border-radius: var(--r-lg);
+  background: var(--card);
+  box-shadow: inset 0 0 0 .5px var(--sep-strong), var(--shadow-sm);
+}
+.lich-shell::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(620px 380px at 92% 8%, rgba(217, 54, 43, .15), transparent 65%),
+    radial-gradient(520px 320px at 8% 100%, rgba(216, 199, 168, .12), transparent 65%);
+}
+.lich-shell > * { position: relative; z-index: 1; }
+.lich-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+.lich-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.lich-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font: 600 11.5px/1 var(--font-mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #F87171;
+}
+:root[data-theme="light"] .lich-kicker { color: #C81E1E; }
+.lich-kicker i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.lich-head h2 {
+  font: 800 clamp(28px, 3.6vw, 42px)/1.08 var(--font-display);
+  letter-spacing: -.03em;
+  color: var(--label);
+}
+.lich-head h2 span { color: var(--label2); }
+.lich-lead {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--label2);
+  margin-top: 12px;
+  max-width: 60ch;
+}
+.lich-points {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  list-style: none;
+}
+.lich-points li {
+  padding: 18px 18px 20px;
+  border-radius: 16px;
+  background: var(--card-2);
+  box-shadow: inset 0 0 0 .5px var(--sep);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.lich-tag {
+  font: 600 11px/1 var(--font-mono);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--zeis-gold);
+}
+:root[data-theme="light"] .lich-tag { color: #9A3412; }
+.lich-points strong {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--label);
+}
+.lich-points span {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--label2);
+}
+.lich-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: .5px solid var(--sep);
+}
+
 .lightbox {
   margin: auto; padding: 0; border: 0; background: transparent;
   max-width: min(96vw, 1800px); max-height: 92vh; overflow: visible;
@@ -1788,12 +1943,13 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.028em; }
 .lightbox-close svg { width: 18px; height: 18px; }
 
 @media (max-width: 900px) {
-  .nkc-stage { grid-template-columns: 1fr; padding: 22px; gap: 24px; }
+  .nkc-stage, .cube-stage { grid-template-columns: 1fr; padding: 22px; gap: 24px; }
   .nkc-phone { max-width: 280px; }
+  .lich-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
   .zeis-showcase, .zeis-showcase.cols-3, .showcase-grid { grid-template-columns: 1fr; }
   .showcase-grid.cols-4 { grid-template-columns: 1fr 1fr; }
-  .nkc-points { grid-template-columns: 1fr; }
+  .nkc-points, .lich-points { grid-template-columns: 1fr; }
   .lightbox-close { top: 8px; right: 8px; }
 }
