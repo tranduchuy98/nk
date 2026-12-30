@@ -1607,6 +1607,14 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.028em; }
   .filter-tab { flex: 1 1 auto; justify-content: center; padding: 9px 11px; font-size: 12.5px; }
 }
 
+/* Narrow screens: the menu slides sideways, the buttons beside it stay on screen */
+@media (max-width: 1020px) {
+  .nav-links { min-width: 0; overflow-x: auto; scrollbar-width: none; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { flex-shrink: 0; white-space: nowrap; }
+  .logo, .nav-right, .nav-cta, .theme-toggle { flex-shrink: 0; white-space: nowrap; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
@@ -1647,7 +1655,9 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.028em; }
 .zeis-showcase .shot figcaption { color: rgba(216, 199, 168, .7); }
 
 .showcase-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 18px; }
+.showcase-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
 .showcase-grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
+.showcase-grid.cols-5 { grid-template-columns: repeat(5, 1fr); }
 .trailer { display: block; width: 100%; height: auto; margin-bottom: 20px; border-radius: 20px; background: #000; }
 
 /* ───────── NK Calorie Flagship Showcase ───────── */
@@ -1689,6 +1699,7 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.028em; }
 .nkc-video {
   display: block;
   width: 100%;
+  height: auto; /* or the height attribute (1280) wins over the ratio */
   aspect-ratio: 9 / 16;
   border-radius: 26px;
   background: #0B0B0D;
@@ -1824,6 +1835,14 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.028em; }
   background: currentColor;
 }
 
+:root[data-theme="light"] .nkc-actions .btn-ghost { color: var(--label); background: var(--card-2); box-shadow: inset 0 0 0 .5px var(--sep-strong); }
+
+.cube-video { grid-template-columns: minmax(250px, 316px) minmax(0, 1fr); margin-bottom: 24px; }
+
+/* ───────── NK Piano ───────── */
+.piano-stage { margin-bottom: 24px; }
+.piano-stage::before { background: radial-gradient(620px 380px at 14% 12%, rgba(197, 174, 135, .13), transparent 65%); }
+
 /* ───────── Âm Lịch Việt Nam Update Showcase ───────── */
 .lich-shell {
   position: relative;
@@ -1943,13 +1962,13 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.028em; }
 .lightbox-close svg { width: 18px; height: 18px; }
 
 @media (max-width: 900px) {
-  .nkc-stage, .cube-stage { grid-template-columns: 1fr; padding: 22px; gap: 24px; }
+  .nkc-stage, .cube-stage, .cube-video { grid-template-columns: 1fr; padding: 22px; gap: 24px; }
   .nkc-phone { max-width: 280px; }
   .lich-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
-  .zeis-showcase, .zeis-showcase.cols-3, .showcase-grid { grid-template-columns: 1fr; }
-  .showcase-grid.cols-4 { grid-template-columns: 1fr 1fr; }
+  .zeis-showcase, .zeis-showcase.cols-3, .showcase-grid, .showcase-grid.cols-3 { grid-template-columns: 1fr; }
+  .showcase-grid.cols-4, .showcase-grid.cols-5 { grid-template-columns: 1fr 1fr; }
   .nkc-points, .lich-points { grid-template-columns: 1fr; }
   .lightbox-close { top: 8px; right: 8px; }
 }
